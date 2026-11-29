@@ -1,5 +1,7 @@
 # 中考英语复合句 30 句投屏版
 
+在线使用：https://xiaowu677.github.io/zhongkao-english-complex-sentences/
+
 用于课堂投屏的单句英语复合句展示页面，包含磨砂揭晓、中文翻译、语法解析、句子目录和英语朗读。
 
 ## 使用

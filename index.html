@@ -1,0 +1,3902 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17333a">
+  <title>中考英语复合句 30 句投屏版</title>
+  <style>
+    :root {
+      --paper: #f5f2e9;
+      --paper-deep: #ece8dc;
+      --card: #fffdf8;
+      --ink: #18292e;
+      --muted: #657477;
+      --line: #ddd8cc;
+      --navy: #17333a;
+      --teal: #168f7b;
+      --teal-soft: rgba(22, 143, 123, 0.12);
+      --amber: #d88928;
+      --amber-soft: rgba(216, 137, 40, 0.16);
+      --violet: #6f5bd3;
+      --violet-soft: rgba(111, 91, 211, 0.13);
+      --coral: #d75b6a;
+      --coral-soft: rgba(215, 91, 106, 0.12);
+      --burnt: #c76032;
+      --burnt-soft: rgba(199, 96, 50, 0.14);
+      --shadow: 0 18px 50px rgba(22, 43, 48, 0.08);
+      --sans: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+      --serif: "Iowan Old Style", "Palatino Linotype", Georgia, "Times New Roman", serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 4% 3%, rgba(219, 157, 59, 0.16), transparent 28rem),
+        radial-gradient(circle at 94% 9%, rgba(28, 152, 128, 0.14), transparent 30rem),
+        linear-gradient(180deg, #f8f5ed 0%, var(--paper) 34%, #efebe1 100%);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body::before {
+      position: fixed;
+      z-index: -1;
+      inset: 0;
+      content: "";
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(23, 51, 58, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(23, 51, 58, 0.035) 1px, transparent 1px);
+      background-size: 36px 36px;
+      mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.65), transparent 78%);
+    }
+
+    button,
+    input {
+      font: inherit;
+    }
+
+    button {
+      color: inherit;
+    }
+
+    button:focus-visible,
+    input:focus-visible {
+      outline: 3px solid rgba(22, 143, 123, 0.3);
+      outline-offset: 3px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .hero {
+      width: min(1200px, calc(100% - 48px));
+      margin: 0 auto;
+      padding: 58px 0 36px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.22fr) minmax(330px, 0.78fr);
+      gap: 54px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 18px;
+      color: #496166;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.13em;
+    }
+
+    .eyebrow-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--teal);
+      box-shadow: 0 0 0 5px rgba(22, 143, 123, 0.12);
+    }
+
+    .hero h1 {
+      max-width: 760px;
+      margin: 0;
+      color: var(--navy);
+      font-family: "STSong", "SimSun", var(--serif);
+      font-size: clamp(3.7rem, 7.5vw, 6.8rem);
+      font-weight: 700;
+      line-height: 0.96;
+      letter-spacing: -0.065em;
+    }
+
+    .hero h1 em {
+      position: relative;
+      color: var(--teal);
+      font-style: normal;
+      white-space: nowrap;
+    }
+
+    .hero h1 em::after {
+      position: absolute;
+      right: -4px;
+      bottom: -2px;
+      left: 2px;
+      height: 9px;
+      content: "";
+      border-radius: 99px;
+      background: rgba(216, 137, 40, 0.34);
+      transform: rotate(-1deg);
+    }
+
+    .hero-copy > p {
+      max-width: 600px;
+      margin: 24px 0 0;
+      color: #516469;
+      font-size: 16px;
+      line-height: 1.85;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+    }
+
+    .meta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 13px;
+      color: #344a50;
+      background: rgba(255, 253, 248, 0.72);
+      border: 1px solid rgba(23, 51, 58, 0.12);
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      backdrop-filter: blur(12px);
+    }
+
+    .meta-pill::before {
+      width: 6px;
+      height: 6px;
+      content: "";
+      border-radius: 50%;
+      background: var(--amber);
+    }
+
+    .hero-poster {
+      position: relative;
+      min-height: 414px;
+      padding: 28px;
+      overflow: hidden;
+      color: #f7f3e8;
+      background:
+        radial-gradient(circle at 110% -10%, rgba(44, 171, 143, 0.55), transparent 45%),
+        linear-gradient(150deg, #1b3c44 0%, #152c33 58%, #10242a 100%);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 30px;
+      box-shadow: 0 28px 75px rgba(18, 44, 50, 0.22);
+      transform: rotate(1.5deg);
+    }
+
+    .hero-poster::before {
+      position: absolute;
+      width: 240px;
+      height: 240px;
+      right: -85px;
+      bottom: -100px;
+      content: "";
+      border: 1px dashed rgba(255, 255, 255, 0.22);
+      border-radius: 50%;
+      box-shadow:
+        0 0 0 34px rgba(255, 255, 255, 0.035),
+        0 0 0 68px rgba(255, 255, 255, 0.025);
+    }
+
+    .poster-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+    }
+
+    .poster-kicker {
+      color: rgba(248, 244, 233, 0.58);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+
+    .poster-number {
+      color: #f0b157;
+      font-family: var(--serif);
+      font-size: 95px;
+      font-weight: 700;
+      line-height: 0.75;
+      letter-spacing: -0.08em;
+    }
+
+    .poster-sentence {
+      position: relative;
+      z-index: 1;
+      margin: 68px 0 0;
+      font-family: var(--serif);
+      font-size: clamp(1.55rem, 2.8vw, 2.18rem);
+      line-height: 1.65;
+      letter-spacing: 0.005em;
+    }
+
+    .poster-hl {
+      padding: 0.08em 0.15em;
+      border-radius: 5px;
+    }
+
+    .poster-hl.clause {
+      background: rgba(216, 137, 40, 0.23);
+      border-bottom: 3px solid #f2ad4b;
+    }
+
+    .poster-hl.main {
+      background: rgba(36, 177, 148, 0.2);
+      border-bottom: 2px solid #45c4a8;
+    }
+
+    .poster-note {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 26px;
+      color: rgba(247, 243, 232, 0.66);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+    }
+
+    .poster-note::before {
+      width: 38px;
+      height: 1px;
+      content: "";
+      background: rgba(247, 243, 232, 0.35);
+    }
+
+    .app-shell {
+      width: min(1200px, calc(100% - 48px));
+      margin: 0 auto;
+      padding-bottom: 70px;
+    }
+
+    .legend-panel {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 18px 30px;
+      padding: 18px 0 20px;
+      border-top: 1px solid rgba(23, 51, 58, 0.12);
+      border-bottom: 1px solid rgba(23, 51, 58, 0.12);
+    }
+
+    .legend-hint {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      color: #52676b;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .legend-hint svg {
+      width: 18px;
+      height: 18px;
+      color: var(--teal);
+    }
+
+    .legend-items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 20px;
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      color: #526267;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .legend-swatch {
+      width: 27px;
+      height: 10px;
+      border-radius: 3px;
+    }
+
+    .legend-swatch.main {
+      background: var(--teal-soft);
+      border-bottom: 2px solid var(--teal);
+    }
+
+    .legend-swatch.clause {
+      background: var(--amber-soft);
+      border-bottom: 3px solid var(--amber);
+    }
+
+    .legend-swatch.marker {
+      background: var(--violet-soft);
+      border-bottom: 2px dotted var(--violet);
+    }
+
+    .legend-swatch.nested {
+      background: var(--coral-soft);
+      border-bottom: 2px dashed var(--coral);
+    }
+
+    .legend-swatch.inversion {
+      background: var(--burnt-soft);
+      border-bottom: 3px double var(--burnt);
+    }
+
+    .control-panel {
+      position: sticky;
+      z-index: 20;
+      top: 12px;
+      margin: 24px 0 26px;
+      padding: 18px;
+      background: rgba(255, 253, 248, 0.89);
+      border: 1px solid rgba(23, 51, 58, 0.1);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(20px);
+    }
+
+    .search-row {
+      display: flex;
+      gap: 12px;
+    }
+
+    .search-box {
+      display: flex;
+      flex: 1;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+      padding: 0 14px;
+      background: #f4f1e8;
+      border: 1px solid transparent;
+      border-radius: 14px;
+      transition: border-color 180ms ease, background 180ms ease;
+    }
+
+    .search-box:focus-within {
+      background: #fff;
+      border-color: rgba(22, 143, 123, 0.38);
+    }
+
+    .search-box svg {
+      flex: 0 0 auto;
+      width: 18px;
+      height: 18px;
+      color: #758488;
+    }
+
+    .search-box input {
+      width: 100%;
+      min-height: 46px;
+      padding: 0;
+      color: var(--ink);
+      background: transparent;
+      border: 0;
+      outline: 0;
+      font-size: 13px;
+    }
+
+    .search-box input::placeholder {
+      color: #8b9697;
+    }
+
+    .search-box kbd {
+      flex: 0 0 auto;
+      min-width: 24px;
+      padding: 3px 6px;
+      color: #859194;
+      background: rgba(255, 255, 255, 0.7);
+      border: 1px solid #ddd8cc;
+      border-radius: 6px;
+      font-family: var(--sans);
+      font-size: 10px;
+      text-align: center;
+    }
+
+    .solid-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 46px;
+      padding: 0 17px;
+      color: #fff;
+      background: var(--navy);
+      border: 1px solid var(--navy);
+      border-radius: 14px;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: transform 160ms ease, background 160ms ease;
+    }
+
+    .solid-btn:hover {
+      background: #23515a;
+      transform: translateY(-1px);
+    }
+
+    .solid-btn svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding-top: 14px;
+    }
+
+    .filter-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .filter-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-height: 34px;
+      padding: 0 12px;
+      color: #617074;
+      background: transparent;
+      border: 1px solid #dfdbd0;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 160ms ease;
+    }
+
+    .filter-chip:hover {
+      color: var(--ink);
+      background: #f6f2e9;
+    }
+
+    .filter-chip.active {
+      color: #fff;
+      background: var(--teal);
+      border-color: var(--teal);
+      box-shadow: 0 6px 16px rgba(22, 143, 123, 0.16);
+    }
+
+    .chip-count {
+      min-width: 19px;
+      padding: 2px 5px;
+      color: inherit;
+      background: rgba(23, 51, 58, 0.07);
+      border-radius: 999px;
+      font-size: 9px;
+      text-align: center;
+    }
+
+    .filter-chip.active .chip-count {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .switch-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: #5a6d70;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .switch-label input {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .switch {
+      position: relative;
+      width: 36px;
+      height: 20px;
+      background: #d8d4c9;
+      border-radius: 999px;
+      transition: background 180ms ease;
+    }
+
+    .switch::after {
+      position: absolute;
+      top: 3px;
+      left: 3px;
+      width: 14px;
+      height: 14px;
+      content: "";
+      background: #fff;
+      border-radius: 50%;
+      box-shadow: 0 2px 5px rgba(23, 51, 58, 0.16);
+      transition: transform 180ms ease;
+    }
+
+    .switch-label input:checked + .switch {
+      background: var(--teal);
+    }
+
+    .switch-label input:checked + .switch::after {
+      transform: translateX(16px);
+    }
+
+    .progress-row {
+      display: grid;
+      grid-template-columns: auto minmax(100px, 1fr) auto;
+      gap: 14px;
+      align-items: center;
+      margin-top: 15px;
+      padding-top: 14px;
+      border-top: 1px solid #ece8df;
+    }
+
+    .progress-copy {
+      color: #617174;
+      font-size: 11px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .progress-copy strong {
+      color: var(--ink);
+      font-family: var(--serif);
+      font-size: 17px;
+    }
+
+    .progress-track {
+      height: 7px;
+      overflow: hidden;
+      background: #e8e4da;
+      border-radius: 99px;
+    }
+
+    .progress-bar {
+      display: block;
+      width: 0;
+      height: 100%;
+      background: linear-gradient(90deg, var(--amber), var(--teal));
+      border-radius: inherit;
+      transition: width 380ms cubic-bezier(0.2, 0.7, 0.2, 1);
+    }
+
+    .text-btn {
+      padding: 4px;
+      color: #7b8789;
+      background: transparent;
+      border: 0;
+      font-size: 10px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .text-btn:hover {
+      color: var(--coral);
+    }
+
+    .results-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin: 0 2px 15px;
+    }
+
+    .results-copy {
+      color: #647377;
+      font-size: 12px;
+    }
+
+    .results-copy strong {
+      color: var(--ink);
+      font-family: var(--serif);
+      font-size: 18px;
+    }
+
+    .utility-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .outline-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-height: 34px;
+      padding: 0 12px;
+      color: #516468;
+      background: rgba(255, 253, 248, 0.64);
+      border: 1px solid rgba(23, 51, 58, 0.13);
+      border-radius: 10px;
+      font-size: 10px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .outline-btn:hover {
+      background: #fffdf8;
+      border-color: rgba(22, 143, 123, 0.35);
+    }
+
+    .outline-btn svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    .sentence-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 17px;
+    }
+
+    .sentence-card {
+      --category-color: var(--violet);
+      --category-soft: rgba(111, 91, 211, 0.1);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      padding: 20px 20px 17px;
+      background:
+        linear-gradient(135deg, rgba(255, 255, 255, 0.9), rgba(255, 253, 248, 0.97)),
+        var(--card);
+      border: 1px solid rgba(23, 51, 58, 0.1);
+      border-radius: 21px;
+      box-shadow: 0 10px 32px rgba(25, 48, 53, 0.045);
+      animation: card-in 460ms both;
+      animation-delay: calc(var(--order) * 24ms);
+      transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+    }
+
+    .sentence-card::before {
+      position: absolute;
+      top: 18px;
+      bottom: 18px;
+      left: 0;
+      width: 4px;
+      content: "";
+      background: var(--category-color);
+      border-radius: 0 99px 99px 0;
+      opacity: 0.74;
+    }
+
+    .sentence-card:hover {
+      border-color: rgba(23, 51, 58, 0.17);
+      box-shadow: 0 16px 40px rgba(25, 48, 53, 0.085);
+      transform: translateY(-2px);
+    }
+
+    .sentence-card.cat-noun {
+      --category-color: var(--violet);
+      --category-soft: rgba(111, 91, 211, 0.1);
+    }
+
+    .sentence-card.cat-relative {
+      --category-color: var(--teal);
+      --category-soft: rgba(22, 143, 123, 0.1);
+    }
+
+    .sentence-card.cat-adverbial {
+      --category-color: var(--amber);
+      --category-soft: rgba(216, 137, 40, 0.1);
+    }
+
+    .sentence-card.cat-special {
+      --category-color: var(--coral);
+      --category-soft: rgba(215, 91, 106, 0.1);
+    }
+
+    .sentence-card.is-mastered {
+      border-color: rgba(22, 143, 123, 0.32);
+      box-shadow: 0 12px 34px rgba(22, 143, 123, 0.09);
+    }
+
+    .sentence-card.is-mastered::before {
+      opacity: 1;
+    }
+
+    .sentence-card.is-spotlight {
+      border-color: var(--amber);
+      box-shadow: 0 0 0 5px rgba(216, 137, 40, 0.13), 0 20px 50px rgba(25, 48, 53, 0.12);
+    }
+
+    .card-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+
+    .card-index {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      color: var(--category-color);
+      background: var(--category-soft);
+      border-radius: 10px;
+      font-family: var(--serif);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .type-pill {
+      display: inline-flex;
+      align-items: center;
+      min-height: 25px;
+      padding: 0 9px;
+      color: var(--category-color);
+      background: var(--category-soft);
+      border-radius: 999px;
+      font-size: 10px;
+      font-weight: 800;
+    }
+
+    .master-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 28px;
+      margin-left: auto;
+      padding: 0 9px;
+      color: #839092;
+      background: transparent;
+      border: 1px solid #e2ded4;
+      border-radius: 999px;
+      font-size: 9px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: 160ms ease;
+    }
+
+    .master-toggle:hover {
+      color: var(--teal);
+      border-color: rgba(22, 143, 123, 0.38);
+    }
+
+    .master-toggle .status-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 14px;
+      height: 14px;
+      border: 1px solid currentColor;
+      border-radius: 50%;
+      font-size: 8px;
+      line-height: 1;
+    }
+
+    .sentence-card.is-mastered .master-toggle {
+      color: #fff;
+      background: var(--teal);
+      border-color: var(--teal);
+    }
+
+    .sentence-card.is-mastered .master-toggle .status-icon {
+      background: rgba(255, 255, 255, 0.17);
+    }
+
+    .sentence-wrap {
+      position: relative;
+      margin: 2px 0 0;
+      padding: 2px 0 4px;
+    }
+
+    .sentence {
+      margin: 0;
+      color: #1b2f34;
+      font-family: var(--serif);
+      font-size: clamp(1.12rem, 1.9vw, 1.33rem);
+      line-height: 1.9;
+      letter-spacing: 0.002em;
+    }
+
+    .segment {
+      position: relative;
+      display: inline;
+      padding: 0.08em 0.13em;
+      border-radius: 4px;
+      cursor: help;
+      transition: background 160ms ease, box-shadow 160ms ease;
+      box-decoration-break: clone;
+      -webkit-box-decoration-break: clone;
+    }
+
+    .segment::after {
+      position: absolute;
+      z-index: 40;
+      bottom: calc(100% + 9px);
+      left: 0;
+      padding: 5px 8px;
+      color: #fff;
+      background: var(--navy);
+      border-radius: 6px;
+      content: attr(data-label);
+      font-family: var(--sans);
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(3px);
+      transition: 130ms ease;
+      white-space: nowrap;
+    }
+
+    .segment:hover::after {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .role-main {
+      background: var(--teal-soft);
+      border-bottom: 2px solid rgba(22, 143, 123, 0.8);
+    }
+
+    .role-clause {
+      background: var(--amber-soft);
+      border-bottom: 3px solid rgba(216, 137, 40, 0.9);
+    }
+
+    .role-marker {
+      color: #5744b9;
+      background: var(--violet-soft);
+      border-bottom: 2px dotted rgba(111, 91, 211, 0.95);
+      font-weight: 700;
+    }
+
+    .role-nested {
+      background: var(--coral-soft);
+      border-bottom: 2px dashed rgba(215, 91, 106, 0.9);
+    }
+
+    .role-inversion {
+      color: #9b4526;
+      background:
+        repeating-linear-gradient(
+          -45deg,
+          rgba(199, 96, 50, 0.12),
+          rgba(199, 96, 50, 0.12) 4px,
+          rgba(199, 96, 50, 0.04) 4px,
+          rgba(199, 96, 50, 0.04) 8px
+        );
+      border-bottom: 3px double rgba(199, 96, 50, 0.9);
+    }
+
+    body.annotations-off .segment {
+      background: transparent;
+      border-bottom-color: transparent;
+      box-shadow: none;
+      cursor: text;
+    }
+
+    body.annotations-off .segment::after {
+      display: none;
+    }
+
+    body.annotations-off .mini-map {
+      opacity: 0.28;
+    }
+
+    .mini-map {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px 13px;
+      margin-top: 10px;
+      transition: opacity 160ms ease;
+    }
+
+    .mini-key {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      color: #849092;
+      font-size: 9px;
+      font-weight: 700;
+    }
+
+    .mini-key i {
+      display: inline-block;
+      width: 17px;
+      height: 7px;
+      border-radius: 2px;
+    }
+
+    .mini-key.role-main i {
+      background: var(--teal-soft);
+      border-bottom: 2px solid var(--teal);
+    }
+
+    .mini-key.role-clause i {
+      background: var(--amber-soft);
+      border-bottom: 3px solid var(--amber);
+    }
+
+    .mini-key.role-marker i {
+      background: var(--violet-soft);
+      border-bottom: 2px dotted var(--violet);
+    }
+
+    .mini-key.role-nested i {
+      background: var(--coral-soft);
+      border-bottom: 2px dashed var(--coral);
+    }
+
+    .mini-key.role-inversion i {
+      background: var(--burnt-soft);
+      border-bottom: 3px double var(--burnt);
+    }
+
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: auto;
+      padding-top: 14px;
+    }
+
+    .action-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 31px;
+      padding: 0 10px;
+      color: #647376;
+      background: #f6f3eb;
+      border: 1px solid transparent;
+      border-radius: 9px;
+      font-size: 9px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: 150ms ease;
+    }
+
+    .action-btn:hover {
+      color: var(--ink);
+      background: #efebe2;
+    }
+
+    .action-btn.is-active {
+      color: var(--teal);
+      background: rgba(22, 143, 123, 0.09);
+      border-color: rgba(22, 143, 123, 0.18);
+    }
+
+    .action-btn svg {
+      width: 13px;
+      height: 13px;
+    }
+
+    .speak-btn {
+      width: 32px;
+      padding: 0;
+    }
+
+    .panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      margin-top: 0;
+      opacity: 0;
+      transition: grid-template-rows 220ms ease, margin-top 220ms ease, opacity 180ms ease;
+    }
+
+    .panel.is-open {
+      grid-template-rows: 1fr;
+      margin-top: 9px;
+      opacity: 1;
+    }
+
+    .panel-inner {
+      min-height: 0;
+      overflow: hidden;
+    }
+
+    .panel-card {
+      padding: 12px 13px;
+      border-radius: 11px;
+      font-size: 11px;
+      line-height: 1.75;
+    }
+
+    .translation-panel .panel-card {
+      color: #3c5358;
+      background: #eef5f2;
+      border-left: 3px solid var(--teal);
+    }
+
+    .note-panel .panel-card {
+      color: #574c3b;
+      background: #faf1df;
+      border-left: 3px solid var(--amber);
+    }
+
+    .panel-label {
+      display: inline-block;
+      margin-right: 7px;
+      color: #7b898b;
+      font-size: 9px;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      padding: 70px 24px;
+      color: #6d7c7f;
+      background: rgba(255, 253, 248, 0.58);
+      border: 1px dashed rgba(23, 51, 58, 0.16);
+      border-radius: 22px;
+      text-align: center;
+    }
+
+    .empty-state strong {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--ink);
+      font-family: var(--serif);
+      font-size: 21px;
+    }
+
+    .page-footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px 30px;
+      width: min(1200px, calc(100% - 48px));
+      margin: 0 auto;
+      padding: 24px 0 44px;
+      color: #7c898b;
+      border-top: 1px solid rgba(23, 51, 58, 0.11);
+      font-size: 10px;
+      line-height: 1.7;
+    }
+
+    .page-footer p {
+      margin: 0;
+    }
+
+    .toast {
+      position: fixed;
+      z-index: 99;
+      right: 20px;
+      bottom: 20px;
+      max-width: min(360px, calc(100% - 40px));
+      padding: 12px 15px;
+      color: #fff;
+      background: var(--navy);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      box-shadow: 0 16px 45px rgba(18, 44, 50, 0.25);
+      font-size: 11px;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(14px);
+      transition: 180ms ease;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes card-in {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 930px) {
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 38px;
+      }
+
+      .hero-poster {
+        min-height: 330px;
+        transform: rotate(0.7deg);
+      }
+
+      .poster-sentence {
+        margin-top: 50px;
+      }
+
+      .sentence-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .hero,
+      .app-shell,
+      .page-footer {
+        width: min(100% - 28px, 1200px);
+      }
+
+      .hero {
+        padding-top: 34px;
+      }
+
+      .hero h1 {
+        font-size: clamp(3.25rem, 17vw, 5rem);
+      }
+
+      .hero-copy > p {
+        font-size: 14px;
+      }
+
+      .hero-poster {
+        min-height: 300px;
+        padding: 22px;
+        border-radius: 23px;
+      }
+
+      .poster-number {
+        font-size: 74px;
+      }
+
+      .poster-sentence {
+        margin-top: 42px;
+        font-size: 1.4rem;
+      }
+
+      .legend-panel {
+        display: block;
+      }
+
+      .legend-items {
+        margin-top: 14px;
+      }
+
+      .control-panel {
+        position: relative;
+        top: auto;
+        margin-top: 18px;
+        padding: 13px;
+      }
+
+      .search-row {
+        flex-direction: column;
+      }
+
+      .search-box kbd {
+        display: none;
+      }
+
+      .filter-row {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .progress-row {
+        grid-template-columns: auto 1fr;
+      }
+
+      .progress-row .text-btn {
+        grid-column: 1 / -1;
+        justify-self: start;
+      }
+
+      .sentence-card {
+        padding: 17px 15px 15px 17px;
+        border-radius: 17px;
+      }
+
+      .sentence {
+        font-size: 1.1rem;
+        line-height: 1.86;
+      }
+
+      .card-head {
+        flex-wrap: wrap;
+      }
+
+      .master-toggle {
+        margin-left: 0;
+      }
+
+      .page-footer {
+        display: block;
+      }
+
+      .page-footer p + p {
+        margin-top: 7px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+
+      body::before,
+      .control-panel,
+      .utility-actions,
+      .card-actions,
+      .master-toggle,
+      .toast {
+        display: none !important;
+      }
+
+      .hero,
+      .app-shell,
+      .page-footer {
+        width: 100%;
+      }
+
+      .hero {
+        display: block;
+        padding: 20px 0;
+      }
+
+      .hero-poster {
+        display: none;
+      }
+
+      .sentence-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .sentence-card {
+        break-inside: avoid;
+        box-shadow: none;
+      }
+
+      .panel {
+        display: block;
+        grid-template-rows: 1fr;
+        margin-top: 9px;
+        opacity: 1;
+      }
+    }
+
+    /* Classroom presentation */
+    body.presentation-mode {
+      overflow: hidden;
+      color: #f7f3e8;
+      background:
+        radial-gradient(circle at 8% 2%, rgba(31, 151, 128, 0.2), transparent 34rem),
+        radial-gradient(circle at 94% 96%, rgba(209, 137, 46, 0.16), transparent 30rem),
+        #102a31;
+    }
+
+    body.presentation-mode::before {
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+      background-size: 42px 42px;
+      mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.8), transparent 88%);
+    }
+
+    body.presentation-mode .hero,
+    body.presentation-mode .app-shell,
+    body.presentation-mode .page-footer {
+      display: none !important;
+    }
+
+    body.presentation-mode .toast {
+      color: #17333a;
+      background: #faf5e9;
+      border-color: rgba(255, 255, 255, 0.7);
+      box-shadow: 0 18px 55px rgba(4, 18, 22, 0.32);
+    }
+
+    .presentation-shell {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-rows: auto minmax(0, 1fr) auto;
+      gap: clamp(12px, 1.6vh, 20px);
+      width: 100%;
+      height: 100svh;
+      min-height: 620px;
+      padding: clamp(14px, 2.1vw, 28px);
+      overflow: hidden;
+    }
+
+    .deck-glow {
+      position: fixed;
+      z-index: -1;
+      width: 28rem;
+      height: 28rem;
+      border-radius: 50%;
+      filter: blur(80px);
+      pointer-events: none;
+    }
+
+    .deck-glow-a {
+      top: -15rem;
+      left: -12rem;
+      background: rgba(29, 154, 130, 0.22);
+    }
+
+    .deck-glow-b {
+      right: -14rem;
+      bottom: -15rem;
+      background: rgba(217, 139, 44, 0.15);
+    }
+
+    .deck-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      min-width: 0;
+      padding: 0 3px;
+    }
+
+    .deck-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .deck-mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 43px;
+      height: 43px;
+      color: #f0b258;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      border-radius: 13px;
+      font-family: var(--serif);
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.05em;
+    }
+
+    .deck-brand-copy {
+      display: grid;
+      gap: 2px;
+    }
+
+    .deck-kicker {
+      color: rgba(247, 243, 232, 0.48);
+      font-size: 9px;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .deck-brand-copy strong {
+      color: #f7f3e8;
+      font-size: 13px;
+      letter-spacing: 0.04em;
+    }
+
+    .deck-top-actions,
+    .deck-navigation,
+    .deck-toggles {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .deck-speech {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .voice-picker {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+      min-height: 40px;
+      padding: 0 7px 0 11px;
+      color: rgba(247, 243, 232, 0.58);
+      background: rgba(255, 255, 255, 0.055);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 11px;
+      backdrop-filter: blur(12px);
+    }
+
+    .voice-picker-label {
+      flex: 0 0 auto;
+      font-size: 8px;
+      font-weight: 900;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .voice-select {
+      width: min(260px, 23vw);
+      min-width: 155px;
+      height: 38px;
+      padding: 0 26px 0 3px;
+      overflow: hidden;
+      color: #f5efe4;
+      background: transparent;
+      border: 0;
+      outline: 0;
+      font-size: 10px;
+      font-weight: 700;
+      text-overflow: ellipsis;
+      cursor: pointer;
+    }
+
+    .voice-select:disabled {
+      color: rgba(247, 243, 232, 0.36);
+      cursor: not-allowed;
+    }
+
+    .voice-select option,
+    .voice-select optgroup {
+      color: #17333a;
+      background: #fffdf8;
+    }
+
+    .speech-btn.is-speaking {
+      color: #102a31;
+      background: #55c8ad;
+      border-color: #55c8ad;
+    }
+
+    .voice-help-btn {
+      width: 40px;
+      padding: 0;
+    }
+
+    .voice-help-btn svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    .deck-tool,
+    .deck-nav-btn,
+    .deck-toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      min-height: 40px;
+      padding: 0 13px;
+      color: rgba(247, 243, 232, 0.76);
+      background: rgba(255, 255, 255, 0.055);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 11px;
+      font-size: 10px;
+      font-weight: 800;
+      cursor: pointer;
+      backdrop-filter: blur(12px);
+      transition: 150ms ease;
+    }
+
+    .deck-tool:hover,
+    .deck-nav-btn:hover,
+    .deck-toggle-btn:hover {
+      color: #fff;
+      background: rgba(255, 255, 255, 0.1);
+      border-color: rgba(255, 255, 255, 0.22);
+    }
+
+    .deck-tool svg,
+    .deck-nav-btn svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    .deck-main {
+      display: grid;
+      place-items: center;
+      min-width: 0;
+      min-height: 0;
+    }
+
+    .presentation-stage {
+      width: min(1500px, 100%);
+      max-height: 100%;
+      min-width: 0;
+      overflow: auto;
+      scrollbar-width: none;
+    }
+
+    .presentation-stage::-webkit-scrollbar {
+      display: none;
+    }
+
+    .deck-slide {
+      position: relative;
+      min-width: 0;
+      padding: clamp(24px, 3.3vw, 52px);
+      overflow: hidden;
+      color: #18292e;
+      background:
+        linear-gradient(135deg, rgba(255, 255, 255, 0.62), transparent 38%),
+        #f8f4e9;
+      border: 1px solid rgba(255, 255, 255, 0.56);
+      border-radius: clamp(20px, 2.1vw, 32px);
+      box-shadow:
+        0 30px 90px rgba(2, 17, 21, 0.28),
+        inset 0 0 0 1px rgba(23, 51, 58, 0.04);
+      animation: deck-slide-in 360ms cubic-bezier(0.22, 0.75, 0.2, 1) both;
+    }
+
+    .deck-slide::before {
+      position: absolute;
+      top: 0;
+      right: 0;
+      left: 0;
+      height: 5px;
+      content: "";
+      background: linear-gradient(90deg, var(--category-color), rgba(255, 255, 255, 0) 68%);
+    }
+
+    .deck-slide::after {
+      position: absolute;
+      right: -0.08em;
+      bottom: -0.22em;
+      color: rgba(23, 51, 58, 0.035);
+      content: attr(data-number);
+      font-family: var(--serif);
+      font-size: clamp(9rem, 22vw, 24rem);
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -0.09em;
+      pointer-events: none;
+    }
+
+    .deck-slide.cat-noun {
+      --category-color: var(--violet);
+    }
+
+    .deck-slide.cat-relative {
+      --category-color: var(--teal);
+    }
+
+    .deck-slide.cat-adverbial {
+      --category-color: var(--amber);
+    }
+
+    .deck-slide.cat-special {
+      --category-color: var(--coral);
+    }
+
+    .slide-meta {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .slide-number {
+      margin-right: 4px;
+      color: var(--category-color);
+      font-family: var(--serif);
+      font-size: clamp(18px, 1.45vw, 24px);
+      font-weight: 800;
+      letter-spacing: -0.04em;
+    }
+
+    .slide-type,
+    .slide-category {
+      display: inline-flex;
+      align-items: center;
+      min-height: 26px;
+      padding: 0 10px;
+      color: var(--category-color);
+      background: color-mix(in srgb, var(--category-color) 11%, transparent);
+      border: 1px solid color-mix(in srgb, var(--category-color) 19%, transparent);
+      border-radius: 999px;
+      font-size: clamp(9px, 0.72vw, 11px);
+      font-weight: 800;
+    }
+
+    .slide-category {
+      color: #667477;
+      background: rgba(23, 51, 58, 0.045);
+      border-color: rgba(23, 51, 58, 0.08);
+    }
+
+    .slide-layout {
+      position: relative;
+      z-index: 1;
+      margin-top: clamp(18px, 3.3vh, 34px);
+    }
+
+    .slide-sentence-column {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-width: 0;
+    }
+
+    .slide-sentence-shell {
+      position: relative;
+      isolation: isolate;
+      border-radius: 17px;
+    }
+
+    .slide-sentence {
+      margin: 0;
+      color: #162b31;
+      font-family: var(--serif);
+      font-size: clamp(2rem, 3.75vw, 4.1rem);
+      font-weight: 500;
+      line-height: 1.62;
+      letter-spacing: -0.012em;
+      transition: filter 300ms ease, opacity 300ms ease, transform 300ms ease;
+    }
+
+    .slide-sentence-shell.is-covered .slide-sentence {
+      opacity: 0.38;
+      filter: blur(13px);
+      transform: scale(0.995);
+      user-select: none;
+    }
+
+    .sentence-cover {
+      position: absolute;
+      z-index: 5;
+      inset: -7px -9px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      width: calc(100% + 18px);
+      padding: 22px;
+      overflow: hidden;
+      color: #40585d;
+      background:
+        linear-gradient(125deg, rgba(255, 255, 255, 0.42), rgba(247, 244, 235, 0.08) 48%, rgba(255, 255, 255, 0.3)),
+        rgba(244, 240, 231, 0.76);
+      border: 1px solid rgba(255, 255, 255, 0.72);
+      border-radius: 17px;
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.86),
+        inset 0 -1px 0 rgba(23, 51, 58, 0.05),
+        0 15px 35px rgba(23, 51, 58, 0.06);
+      backdrop-filter: blur(17px) saturate(0.82);
+      -webkit-backdrop-filter: blur(17px) saturate(0.82);
+      cursor: pointer;
+      transition:
+        opacity 260ms ease,
+        visibility 0s linear 260ms,
+        transform 260ms ease;
+    }
+
+    .sentence-cover::before {
+      position: absolute;
+      inset: 0;
+      content: "";
+      background:
+        radial-gradient(circle at 18% 20%, rgba(255, 255, 255, 0.85), transparent 25%),
+        radial-gradient(circle at 82% 78%, rgba(255, 255, 255, 0.55), transparent 22%);
+      opacity: 0.66;
+      pointer-events: none;
+    }
+
+    .sentence-cover::after {
+      position: absolute;
+      top: -70%;
+      left: -18%;
+      width: 42%;
+      height: 240%;
+      content: "";
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.34), transparent);
+      transform: rotate(17deg);
+      transition: transform 600ms ease;
+      pointer-events: none;
+    }
+
+    .sentence-cover:hover::after {
+      transform: translateX(250%) rotate(17deg);
+    }
+
+    .sentence-cover:hover {
+      background:
+        linear-gradient(125deg, rgba(255, 255, 255, 0.5), rgba(247, 244, 235, 0.12) 48%, rgba(255, 255, 255, 0.36)),
+        rgba(244, 240, 231, 0.8);
+    }
+
+    .sentence-cover.is-revealed {
+      visibility: hidden;
+      opacity: 0;
+      pointer-events: none;
+      transform: scale(1.018);
+    }
+
+    .reveal-mark {
+      position: relative;
+      z-index: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      color: #fff;
+      background: #17333a;
+      border-radius: 50%;
+      box-shadow: 0 8px 20px rgba(23, 51, 58, 0.18);
+    }
+
+    .reveal-mark svg {
+      width: 17px;
+      height: 17px;
+    }
+
+    .reveal-title,
+    .reveal-subtitle {
+      position: relative;
+      z-index: 1;
+      display: block;
+    }
+
+    .reveal-title {
+      color: #314a50;
+      font-size: clamp(11px, 0.92vw, 14px);
+      font-weight: 900;
+      letter-spacing: 0.08em;
+    }
+
+    .reveal-subtitle {
+      color: rgba(49, 74, 80, 0.54);
+      font-size: clamp(8px, 0.64vw, 10px);
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .deck-slide .segment {
+      padding: 0.035em 0.11em;
+      cursor: default;
+    }
+
+    .deck-slide .segment::after {
+      display: none;
+    }
+
+    .deck-slide .role-main {
+      background: rgba(22, 143, 123, 0.15);
+      border-bottom: 0.075em solid #168f7b;
+    }
+
+    .deck-slide .role-clause {
+      background: rgba(216, 137, 40, 0.18);
+      border-bottom: 0.09em solid #d88928;
+    }
+
+    .deck-slide .role-marker {
+      color: #5945bd;
+      background: rgba(111, 91, 211, 0.14);
+      border-bottom: 0.07em dotted #6f5bd3;
+    }
+
+    .deck-slide .role-nested {
+      background: rgba(215, 91, 106, 0.12);
+      border-bottom: 0.07em dashed #d75b6a;
+    }
+
+    .deck-slide .role-inversion {
+      color: #954422;
+      background:
+        repeating-linear-gradient(
+          -45deg,
+          rgba(199, 96, 50, 0.17),
+          rgba(199, 96, 50, 0.17) 5px,
+          rgba(199, 96, 50, 0.055) 5px,
+          rgba(199, 96, 50, 0.055) 10px
+        );
+      border-bottom: 0.09em double #c76032;
+    }
+
+    .slide-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 11px 18px;
+      margin-top: clamp(18px, 3vh, 30px);
+    }
+
+    .slide-legend .mini-key {
+      gap: 7px;
+      color: #738184;
+      font-size: clamp(9px, 0.72vw, 11px);
+    }
+
+    .slide-legend .mini-key i {
+      width: 25px;
+      height: 9px;
+    }
+
+    .deck-toggle-btn kbd {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 25px;
+      height: 24px;
+      padding: 0 6px;
+      color: #465c61;
+      background: rgba(255, 255, 255, 0.62);
+      border: 1px solid rgba(23, 51, 58, 0.12);
+      border-radius: 6px;
+      font-family: var(--sans);
+      font-size: 10px;
+      font-weight: 900;
+      box-shadow: 0 2px 0 rgba(23, 51, 58, 0.08);
+    }
+
+    .slide-insight-strip {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 11px;
+      margin-top: clamp(16px, 2.4vh, 24px);
+    }
+
+    .slide-insight-strip[hidden] {
+      display: none;
+    }
+
+    .insight-card {
+      display: none;
+      padding: clamp(11px, 1vw, 15px) clamp(12px, 1.15vw, 17px);
+      background: rgba(255, 253, 248, 0.75);
+      border-radius: 12px;
+    }
+
+    .insight-card.is-visible {
+      display: block;
+      animation: insight-in 220ms ease both;
+    }
+
+    .translation-card {
+      border-left: 3px solid var(--teal);
+    }
+
+    .note-card {
+      border-left: 3px solid var(--amber);
+    }
+
+    .insight-card-label {
+      display: block;
+      margin-bottom: 6px;
+      color: #829092;
+      font-size: 8px;
+      font-weight: 900;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .insight-card p {
+      margin: 0;
+      color: #324b50;
+      font-size: clamp(11px, 0.92vw, 14px);
+      line-height: 1.7;
+    }
+
+    .note-card p {
+      color: #544a3b;
+    }
+
+    .deck-footer {
+      display: grid;
+      grid-template-columns: minmax(205px, 1fr) minmax(260px, 1.5fr) minmax(205px, 1fr);
+      align-items: center;
+      gap: clamp(14px, 2vw, 28px);
+      padding: 0 3px;
+    }
+
+    .deck-navigation {
+      justify-self: start;
+    }
+
+    .deck-nav-btn.primary {
+      color: #102a31;
+      background: #efb35a;
+      border-color: #efb35a;
+    }
+
+    .deck-nav-btn.primary:hover {
+      color: #0e252b;
+      background: #ffc46e;
+      border-color: #ffc46e;
+    }
+
+    .deck-nav-btn:disabled {
+      opacity: 0.3;
+      cursor: not-allowed;
+    }
+
+    .deck-progress-area {
+      display: grid;
+      gap: 8px;
+      width: 100%;
+      min-width: 0;
+    }
+
+    .deck-status {
+      display: flex;
+      align-items: baseline;
+      justify-content: center;
+      gap: 5px;
+      color: rgba(247, 243, 232, 0.54);
+      font-size: 10px;
+      font-weight: 700;
+    }
+
+    .deck-status strong {
+      color: #f7f3e8;
+      font-family: var(--serif);
+      font-size: 17px;
+      letter-spacing: -0.03em;
+    }
+
+    .status-divider {
+      width: 1px;
+      height: 10px;
+      margin: 0 5px;
+      background: rgba(255, 255, 255, 0.17);
+    }
+
+    #slideType {
+      color: #eab15f;
+    }
+
+    .slide-progress {
+      display: grid;
+      grid-template-columns: repeat(30, minmax(2px, 1fr));
+      gap: 3px;
+      width: 100%;
+    }
+
+    .progress-segment {
+      height: 5px;
+      padding: 0;
+      background: rgba(255, 255, 255, 0.13);
+      border: 0;
+      border-radius: 99px;
+      cursor: pointer;
+      transition: background 140ms ease, transform 140ms ease;
+    }
+
+    .progress-segment:hover {
+      background: rgba(255, 255, 255, 0.34);
+      transform: scaleY(1.5);
+    }
+
+    .progress-segment.is-past {
+      background: rgba(87, 199, 173, 0.5);
+    }
+
+    .progress-segment.is-current {
+      background: #efb35a;
+      box-shadow: 0 0 0 2px rgba(239, 179, 90, 0.16);
+      transform: scaleY(1.45);
+    }
+
+    .deck-shortcuts {
+      margin: 0;
+      color: rgba(247, 243, 232, 0.34);
+      font-size: 8px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-align: center;
+    }
+
+    .deck-toggles {
+      justify-self: end;
+    }
+
+    .deck-toggle-btn {
+      padding: 0 11px;
+    }
+
+    .deck-toggle-btn kbd {
+      min-width: 22px;
+      height: 21px;
+      color: rgba(247, 243, 232, 0.62);
+      background: rgba(255, 255, 255, 0.07);
+      border-color: rgba(255, 255, 255, 0.12);
+      box-shadow: none;
+    }
+
+    .deck-toggle-btn.is-active {
+      color: #112b32;
+      background: #55c8ad;
+      border-color: #55c8ad;
+    }
+
+    .deck-toggle-btn.is-active kbd {
+      color: #12333a;
+      background: rgba(255, 255, 255, 0.42);
+      border-color: transparent;
+    }
+
+    .overview-dialog {
+      width: min(900px, calc(100% - 30px));
+      max-height: min(760px, calc(100svh - 34px));
+      padding: 0;
+      overflow: hidden;
+      color: var(--ink);
+      background: #f8f4e9;
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      border-radius: 24px;
+      box-shadow: 0 35px 100px rgba(3, 16, 20, 0.45);
+    }
+
+    .overview-dialog::backdrop {
+      background: rgba(5, 20, 24, 0.76);
+      backdrop-filter: blur(9px);
+    }
+
+    .overview-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 20px 22px 15px;
+      border-bottom: 1px solid rgba(23, 51, 58, 0.1);
+    }
+
+    .overview-head h2 {
+      margin: 0;
+      font-family: "STSong", "SimSun", var(--serif);
+      font-size: 24px;
+      letter-spacing: -0.045em;
+    }
+
+    .overview-head p {
+      margin: 4px 0 0;
+      color: #758184;
+      font-size: 10px;
+    }
+
+    .overview-close {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      color: #5f7175;
+      background: rgba(23, 51, 58, 0.055);
+      border: 1px solid rgba(23, 51, 58, 0.08);
+      border-radius: 10px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    .overview-grid {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 8px;
+      max-height: min(600px, calc(100svh - 160px));
+      padding: 17px 20px 20px;
+      overflow: auto;
+    }
+
+    .overview-item {
+      --item-color: var(--violet);
+      display: grid;
+      gap: 5px;
+      min-width: 0;
+      padding: 10px;
+      color: #516368;
+      background: rgba(255, 253, 248, 0.76);
+      border: 1px solid rgba(23, 51, 58, 0.09);
+      border-radius: 10px;
+      text-align: left;
+      cursor: pointer;
+      transition: 140ms ease;
+    }
+
+    .overview-item[data-category="relative"] {
+      --item-color: var(--teal);
+    }
+
+    .overview-item[data-category="adverbial"] {
+      --item-color: var(--amber);
+    }
+
+    .overview-item[data-category="special"] {
+      --item-color: var(--coral);
+    }
+
+    .overview-item:hover {
+      background: #fffdf8;
+      border-color: color-mix(in srgb, var(--item-color) 48%, transparent);
+      transform: translateY(-1px);
+    }
+
+    .overview-item.is-current {
+      color: #fff;
+      background: var(--item-color);
+      border-color: var(--item-color);
+    }
+
+    .overview-num {
+      color: var(--item-color);
+      font-family: var(--serif);
+      font-size: 17px;
+      font-weight: 800;
+    }
+
+    .overview-item.is-current .overview-num {
+      color: #fff;
+    }
+
+    .overview-type {
+      overflow: hidden;
+      font-size: 8px;
+      font-weight: 700;
+      line-height: 1.35;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .voice-help-dialog {
+      width: min(760px, calc(100% - 30px));
+    }
+
+    .voice-help-body {
+      display: grid;
+      gap: 14px;
+      padding: 18px 20px 21px;
+      overflow: auto;
+    }
+
+    .voice-help-note {
+      margin: 0;
+      padding: 12px 14px;
+      color: #4e6367;
+      background: rgba(22, 143, 123, 0.075);
+      border-left: 3px solid var(--teal);
+      border-radius: 9px;
+      font-size: 11px;
+      line-height: 1.75;
+    }
+
+    .voice-guide-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .voice-guide-card {
+      min-width: 0;
+      padding: 13px;
+      background: rgba(255, 253, 248, 0.76);
+      border: 1px solid rgba(23, 51, 58, 0.09);
+      border-radius: 11px;
+    }
+
+    .voice-guide-card h3 {
+      margin: 0 0 6px;
+      color: #324b50;
+      font-size: 11px;
+    }
+
+    .voice-guide-card p {
+      margin: 0;
+      color: #718083;
+      font-size: 9px;
+      line-height: 1.7;
+    }
+
+    .voice-help-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .voice-help-actions p {
+      margin: 0;
+      color: #849092;
+      font-size: 9px;
+    }
+
+    .voice-refresh-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 36px;
+      padding: 0 13px;
+      color: #fff;
+      background: var(--teal);
+      border: 0;
+      border-radius: 9px;
+      font-size: 10px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    @keyframes deck-slide-in {
+      from {
+        opacity: 0;
+        transform: translateY(10px) scale(0.995);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    @keyframes insight-in {
+      from {
+        opacity: 0;
+        transform: translateY(4px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 1080px) {
+      .voice-select {
+        width: 185px;
+      }
+
+      .deck-footer {
+        grid-template-columns: auto minmax(180px, 1fr) auto;
+      }
+    }
+
+    @media (max-width: 860px) {
+      body.presentation-mode {
+        overflow: auto;
+      }
+
+      .presentation-shell {
+        height: auto;
+        min-height: 100svh;
+        overflow: visible;
+      }
+
+      .presentation-stage {
+        overflow: visible;
+      }
+
+      .deck-topbar {
+        flex-wrap: wrap;
+      }
+
+      .deck-speech {
+        order: 3;
+        width: 100%;
+      }
+
+      .voice-picker {
+        flex: 1;
+      }
+
+      .voice-select {
+        flex: 1;
+        width: auto;
+      }
+
+      .voice-guide-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .slide-insight-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .deck-footer {
+        grid-template-columns: 1fr auto;
+      }
+
+      .deck-progress-area {
+        grid-row: 2;
+        grid-column: 1 / -1;
+      }
+
+      .deck-toggles {
+        justify-self: end;
+      }
+
+      .overview-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 560px) {
+      .presentation-shell {
+        gap: 13px;
+        padding: 12px;
+      }
+
+      .deck-brand .deck-kicker,
+      .deck-shortcuts {
+        display: none;
+      }
+
+      .deck-speech {
+        gap: 6px;
+      }
+
+      .voice-picker {
+        padding-left: 9px;
+      }
+
+      .voice-picker-label {
+        display: none;
+      }
+
+      .voice-select {
+        min-width: 0;
+        font-size: 9px;
+      }
+
+      .deck-top-actions .deck-tool {
+        width: 40px;
+        padding: 0;
+        font-size: 0;
+      }
+
+      .deck-top-actions .deck-tool svg {
+        width: 17px;
+        height: 17px;
+      }
+
+      .deck-slide {
+        padding: 21px 17px 24px;
+      }
+
+      .slide-sentence {
+        font-size: clamp(1.65rem, 7.4vw, 2.25rem);
+        line-height: 1.7;
+      }
+
+      .slide-layout {
+        margin-top: 18px;
+      }
+
+      .deck-nav-btn {
+        min-height: 39px;
+        padding: 0 10px;
+      }
+
+      .deck-nav-btn .button-long {
+        display: none;
+      }
+
+      .deck-toggle-btn {
+        padding: 0 9px;
+        font-size: 9px;
+      }
+
+      .deck-toggles {
+        gap: 6px;
+      }
+
+      .overview-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+  </style>
+</head>
+<body class="presentation-mode">
+  <section class="presentation-shell" aria-label="课堂投屏模式">
+    <span class="deck-glow deck-glow-a" aria-hidden="true"></span>
+    <span class="deck-glow deck-glow-b" aria-hidden="true"></span>
+
+    <header class="deck-topbar">
+      <div class="deck-brand">
+        <span class="deck-mark" aria-hidden="true">30</span>
+        <span class="deck-brand-copy">
+          <span class="deck-kicker">Zhongkao English · Complex Sentences</span>
+          <strong>复合句课堂投屏</strong>
+        </span>
+      </div>
+      <div class="deck-speech" aria-label="英语语音朗读">
+        <label class="voice-picker">
+          <span class="voice-picker-label">音色</span>
+          <select class="voice-select" id="voiceSelect" aria-label="选择英语朗读音色">
+            <option value="">正在读取音色...</option>
+          </select>
+        </label>
+        <button class="deck-tool speech-btn" id="speakBtn" type="button" aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 10v4h3l4 3V7l-4 3H5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+            <path d="M15 9.2c.8.7 1.2 1.7 1.2 2.8s-.4 2.1-1.2 2.8M17.5 6.8c1.4 1.2 2.2 3 2.2 5.2s-.8 4-2.2 5.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+          <span id="speakLabel">朗读</span>
+        </button>
+        <button class="deck-tool voice-help-btn" id="voiceHelpBtn" type="button" aria-haspopup="dialog" aria-label="语音包安装说明" title="语音包安装说明">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/>
+            <path d="M12 10.8v5M12 7.8v.3" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <div class="deck-top-actions">
+        <button class="deck-tool" id="overviewBtn" type="button" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="4" y="4" width="6" height="6" rx="1.2" stroke="currentColor" stroke-width="1.7"/>
+            <rect x="14" y="4" width="6" height="6" rx="1.2" stroke="currentColor" stroke-width="1.7"/>
+            <rect x="4" y="14" width="6" height="6" rx="1.2" stroke="currentColor" stroke-width="1.7"/>
+            <rect x="14" y="14" width="6" height="6" rx="1.2" stroke="currentColor" stroke-width="1.7"/>
+          </svg>
+          目录
+        </button>
+        <button class="deck-tool" id="fullscreenBtn" type="button">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M8.5 4H4v4.5M15.5 4H20v4.5M20 15.5V20h-4.5M8.5 20H4v-4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>全屏</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="deck-main">
+      <div class="presentation-stage" id="presentationStage" aria-live="polite"></div>
+    </main>
+
+    <footer class="deck-footer">
+      <div class="deck-navigation">
+        <button class="deck-nav-btn" id="prevSlideBtn" type="button">
+          <span aria-hidden="true">←</span>
+          <span class="button-long">上一句</span>
+        </button>
+        <button class="deck-nav-btn primary" id="nextSlideBtn" type="button">
+          <span class="button-long">下一句</span>
+          <span aria-hidden="true">→</span>
+        </button>
+      </div>
+
+      <div class="deck-progress-area">
+        <div class="deck-status">
+          <span>第</span>
+          <strong id="slideIndex">01</strong>
+          <span>/ 30 句</span>
+          <span class="status-divider" aria-hidden="true"></span>
+          <span id="slideType">宾语从句</span>
+        </div>
+        <div class="slide-progress" id="slideProgress" aria-label="句子进度"></div>
+        <p class="deck-shortcuts">点击磨砂层揭晓英文 · 空格 / → 下一句 · ← 上一句 · R 朗读 · T 翻译 · G 解析 · O 目录 · F 全屏</p>
+      </div>
+
+      <div class="deck-toggles">
+        <button class="deck-toggle-btn" id="translationToggle" type="button" aria-pressed="false">
+          <kbd>T</kbd>
+          <span>中文翻译</span>
+        </button>
+        <button class="deck-toggle-btn" id="noteToggle" type="button" aria-pressed="false">
+          <kbd>G</kbd>
+          <span>语法解析</span>
+        </button>
+      </div>
+    </footer>
+  </section>
+
+  <dialog class="overview-dialog" id="overviewDialog" aria-labelledby="overviewTitle">
+    <div class="overview-head">
+      <div>
+        <h2 id="overviewTitle">句子目录</h2>
+        <p>只显示序号和句型；点击序号跳转，不提前展示句子。</p>
+      </div>
+      <button class="overview-close" id="closeOverviewBtn" type="button" aria-label="关闭目录">×</button>
+    </div>
+    <div class="overview-grid" id="overviewGrid"></div>
+  </dialog>
+
+  <dialog class="overview-dialog voice-help-dialog" id="voiceHelpDialog" aria-labelledby="voiceHelpTitle">
+    <div class="overview-head">
+      <div>
+        <h2 id="voiceHelpTitle">语音包与音色</h2>
+        <p>页面会优先读取设备中可用的微软英语音色。</p>
+      </div>
+      <button class="overview-close" id="closeVoiceHelpBtn" type="button" aria-label="关闭语音包说明">×</button>
+    </div>
+    <div class="voice-help-body">
+      <p class="voice-help-note">网页受浏览器与手机系统限制，不能直接替你安装系统语音包。下拉列表中缺少微软音色时，请先在设备设置中下载英语语音，再返回此页点击“重新读取音色”。</p>
+      <div class="voice-guide-grid">
+        <section class="voice-guide-card">
+          <h3>Windows / Edge</h3>
+          <p>设置 → 时间和语言 → 语音 → 管理语音 → 添加英语语音。完成后刷新页面。</p>
+        </section>
+        <section class="voice-guide-card">
+          <h3>Android</h3>
+          <p>设置 → 无障碍或系统设置 → 文字转语音输出 → 安装语音数据 → 选择英语。不同品牌的菜单名称可能略有差异。</p>
+        </section>
+        <section class="voice-guide-card">
+          <h3>iPhone / iPad</h3>
+          <p>设置 → 辅助功能 → 朗读内容 → 声音 → 英语 → 下载所需音色。建议选择高质量音色。</p>
+        </section>
+      </div>
+      <div class="voice-help-actions">
+        <p>安装后若列表仍未更新，可关闭并重新打开浏览器。</p>
+        <button class="voice-refresh-btn" id="refreshVoicesBtn" type="button">重新读取音色</button>
+      </div>
+    </div>
+  </dialog>
+
+  <header class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow">
+        <span class="eyebrow-dot" aria-hidden="true"></span>
+        中考英语 · 写作句型互动手册
+      </div>
+      <h1>复合句，<br><em>看懂</em>再背。</h1>
+      <p>30 个适合中考写作的高频句型。用不同颜色的色块和线型拆开主句、从句与引导词，筛选、朗读、看翻译，再把真正会用的句子标记为“已掌握”。</p>
+      <div class="hero-meta" aria-label="页面特色">
+        <span class="meta-pill">30 句完整收录</span>
+        <span class="meta-pill">4 类结构筛选</span>
+        <span class="meta-pill">可离线使用</span>
+      </div>
+    </div>
+
+    <aside class="hero-poster" aria-label="复合句色彩标注示例">
+      <div class="poster-top">
+        <span class="poster-kicker">Annotated Sentence</span>
+        <span class="poster-number">30</span>
+      </div>
+      <p class="poster-sentence">
+        <span class="poster-hl clause">Although I failed,</span>
+        <span class="poster-hl main">I never stopped trying.</span>
+      </p>
+      <div class="poster-note">颜色负责分区，线型负责说明结构</div>
+    </aside>
+  </header>
+
+  <main class="app-shell">
+    <section class="legend-panel" aria-label="标注颜色说明">
+      <div class="legend-hint">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M5 19V8.5L12 4l7 4.5V19" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M8.5 19v-5.5h7V19" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        悬停色块可查看名称；点击“语法拆解”看用法
+      </div>
+      <div class="legend-items">
+        <span class="legend-item"><i class="legend-swatch main"></i>主句</span>
+        <span class="legend-item"><i class="legend-swatch clause"></i>从句</span>
+        <span class="legend-item"><i class="legend-swatch marker"></i>引导词</span>
+        <span class="legend-item"><i class="legend-swatch nested"></i>嵌套 / 补充</span>
+        <span class="legend-item"><i class="legend-swatch inversion"></i>倒装</span>
+      </div>
+    </section>
+
+    <section class="control-panel" aria-label="搜索与筛选">
+      <div class="search-row">
+        <label class="search-box">
+          <span class="sr-only">搜索英文、中文或语法类型</span>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="10.8" cy="10.8" r="6.4" stroke="currentColor" stroke-width="1.8"/>
+            <path d="m16 16 4.2 4.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <input id="searchInput" type="search" placeholder="搜索英文、中文或语法类型，例如：because、让步、倒装">
+          <kbd>/</kbd>
+        </label>
+        <button class="solid-btn" id="randomBtn" type="button">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h3.2c4.8 0 5.6 10 10.4 10H20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="m17 14 3 3-3 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M4 17h3.2c1.7 0 2.9-1.2 4-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="m17 4 3 3-3 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          随机抽一句
+        </button>
+      </div>
+
+      <div class="filter-row">
+        <div class="filter-chips" id="filterChips" aria-label="按语法类型筛选">
+          <button class="filter-chip active" type="button" data-filter="all">全部 <span class="chip-count" data-count="all">30</span></button>
+          <button class="filter-chip" type="button" data-filter="noun">名词性从句 <span class="chip-count" data-count="noun">0</span></button>
+          <button class="filter-chip" type="button" data-filter="relative">定语从句 <span class="chip-count" data-count="relative">0</span></button>
+          <button class="filter-chip" type="button" data-filter="adverbial">状语从句 <span class="chip-count" data-count="adverbial">0</span></button>
+          <button class="filter-chip" type="button" data-filter="special">倒装 / 比较 <span class="chip-count" data-count="special">0</span></button>
+        </div>
+        <label class="switch-label">
+          <input id="unmasteredToggle" type="checkbox">
+          <span class="switch" aria-hidden="true"></span>
+          只看未掌握
+        </label>
+      </div>
+
+      <div class="progress-row">
+        <span class="progress-copy"><strong id="masteredCount">0</strong> / 30 已掌握</span>
+        <span class="progress-track" aria-hidden="true"><span class="progress-bar" id="progressBar"></span></span>
+        <button class="text-btn" id="resetBtn" type="button">重置掌握进度</button>
+      </div>
+    </section>
+
+    <div class="results-bar">
+      <div class="results-copy" aria-live="polite">当前显示 <strong id="visibleCount">30</strong> 句</div>
+      <div class="utility-actions">
+        <button class="outline-btn" id="annotationToggle" type="button" aria-pressed="true">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 17.5 15.5 6l2.5 2.5L6.5 20H4v-2.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+            <path d="m14 7.5 2.5 2.5M5 5h5M5 9h3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+          <span>隐藏标注</span>
+        </button>
+        <button class="outline-btn" id="revealAllBtn" type="button" aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 6.5h16M4 12h10M4 17.5h7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+          <span>翻译全部显示</span>
+        </button>
+      </div>
+    </div>
+
+    <section class="sentence-grid" id="sentenceGrid" aria-label="30 个复合句"></section>
+  </main>
+
+  <footer class="page-footer">
+    <p>建议每篇作文使用 3—4 个复合句；先保证语序、时态和主谓一致，再追求结构丰富。</p>
+    <p>标注说明 · 颜色与线型共同区分结构，便于在黑白打印时也能辨认。</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const sentences = [
+      {
+        id: 1,
+        category: "noun",
+        type: "宾语从句",
+        translation: "我相信，小小的善举能让我们的校园更加温暖。",
+        note: "that 引导宾语从句，作 believe 的宾语。宾语从句必须使用陈述语序。",
+        segments: [
+          ["I believe", "main"],
+          ["that", "marker"],
+          ["small acts of kindness can make our school a warmer place.", "clause"]
+        ]
+      },
+      {
+        id: 2,
+        category: "adverbial",
+        type: "原因状语从句",
+        translation: "我喜欢阅读，因为它为我打开了一扇了解世界的窗，也帮助我更深入地思考。",
+        note: "because 引导原因状语从句，说明喜欢阅读的原因。because 不能与 so 在同一句中重复使用。",
+        segments: [
+          ["I enjoy reading", "main"],
+          ["because", "marker"],
+          ["it opens a window to the world and helps me think more deeply.", "clause"]
+        ]
+      },
+      {
+        id: 3,
+        category: "adverbial",
+        type: "条件状语从句",
+        translation: "如果我们每天迈出一小步，最终就会带来巨大的改变。",
+        note: "if 引导条件状语从句，写作中常遵循“主将从现”：主句用一般将来时，从句用一般现在时。",
+        segments: [
+          ["If", "marker"],
+          ["we take small steps every day,", "clause"],
+          ["we will make a big difference in the end.", "main"]
+        ]
+      },
+      {
+        id: 4,
+        category: "adverbial",
+        type: "让步状语从句",
+        translation: "虽然我失败过很多次，但我从未停止尝试。",
+        note: "although / though 引导让步状语从句，表示“虽然、尽管”；不能与 but 连用。",
+        segments: [
+          ["Although", "marker"],
+          ["I failed many times,", "clause"],
+          ["I never stopped trying.", "main"]
+        ]
+      },
+      {
+        id: 5,
+        category: "adverbial",
+        type: "时间状语从句",
+        translation: "考试一结束，我就感到如释重负。",
+        note: "as soon as 引导时间状语从句，表示“一……就……”。主句和从句通常使用相同时态，也可根据语境调整。",
+        segments: [
+          ["As soon as", "marker"],
+          ["the exam ended,", "clause"],
+          ["I felt a great sense of relief.", "main"]
+        ]
+      },
+      {
+        id: 6,
+        category: "adverbial",
+        type: "结果状语从句",
+        translation: "我被志愿者们的善意深深感动，于是决定加入他们。",
+        note: "so + 形容词 / 副词 + that 引导结果状语从句。这里 so 修饰 moved，that 引出被感动后产生的结果。",
+        segments: [
+          ["I was so moved by the volunteers' kindness", "main"],
+          ["that", "marker"],
+          ["I decided to join them.", "clause"]
+        ]
+      },
+      {
+        id: 7,
+        category: "relative",
+        type: "定语从句",
+        translation: "对我影响最大的老师是王老师，她的耐心改变了我。",
+        note: "who 指人并在第一个定语从句中作主语；whose 表示所属关系，引导第二个定语从句修饰 Ms. Wang。",
+        segments: [
+          ["The teacher", "main"],
+          ["who", "marker"],
+          ["influenced me most", "clause"],
+          ["was Ms. Wang,", "main"],
+          ["whose", "marker"],
+          ["patience changed me.", "nested", "补充定语从句"]
+        ]
+      },
+      {
+        id: 8,
+        category: "noun",
+        type: "主语从句 + 表语从句",
+        translation: "最令我感动的是，父母一直支持着我。",
+        note: "What 引导主语从句，在 was 前作整个句子的主语；that 引导表语从句，说明 was 后面的内容。",
+        segments: [
+          ["What", "marker"],
+          ["impressed me most", "clause"],
+          ["was", "main"],
+          ["that", "marker"],
+          ["my parents always stood by me.", "nested", "表语从句"]
+        ]
+      },
+      {
+        id: 9,
+        category: "noun",
+        type: "定语从句 + 表语从句",
+        translation: "我喜欢跑步的原因是，它教会了我团队合作和坚持不懈。",
+        note: "why 引导定语从句修饰 reason；that 引导表语从句，说明 reason 的具体内容。",
+        segments: [
+          ["The reason", "main"],
+          ["why", "marker"],
+          ["I love running", "clause"],
+          ["is", "main"],
+          ["that", "marker"],
+          ["it teaches me teamwork and perseverance.", "nested", "表语从句"]
+        ]
+      },
+      {
+        id: 10,
+        category: "adverbial",
+        type: "让步状语从句",
+        translation: "无论挑战多么艰难，我都会勇敢面对。",
+        note: "no matter how 表示“无论多么”，后面接形容词或副词，再接主语和谓语。从句保持陈述语序。",
+        segments: [
+          ["No matter how", "marker"],
+          ["difficult the challenge is,", "clause"],
+          ["I will face it with courage.", "main"]
+        ]
+      },
+      {
+        id: 11,
+        category: "noun",
+        type: "宾语从句",
+        translation: "我想知道你是否能给我一些建议。",
+        note: "if 引导宾语从句，表示“是否”。从句使用陈述语序：you could give...，不能写成 could you give...。",
+        segments: [
+          ["I wonder", "main"],
+          ["if", "marker"],
+          ["you could give me some advice.", "clause"]
+        ]
+      },
+      {
+        id: 12,
+        category: "noun",
+        type: "宾语从句",
+        translation: "你能告诉我怎样才能提高英语水平吗？",
+        note: "how 引导宾语从句，作 tell 的直接宾语。疑问词后面必须使用陈述语序：how I can improve...。",
+        segments: [
+          ["Could you tell me", "main"],
+          ["how", "marker"],
+          ["I can improve my English?", "clause"]
+        ]
+      },
+      {
+        id: 13,
+        category: "noun",
+        type: "主语从句",
+        translation: "我们保护环境是很重要的。",
+        note: "It 作形式主语，真正的主语是 that 从句。句中 should 在英式英语中常见，语法上也常可省略。",
+        segments: [
+          ["It is important", "main"],
+          ["that", "marker"],
+          ["we should protect our environment.", "clause"]
+        ]
+      },
+      {
+        id: 14,
+        category: "noun",
+        type: "同位语从句",
+        translation: "毫无疑问，努力会带来成功。",
+        note: "that 引导同位语从句，解释抽象名词 doubt 的具体内容。There is no doubt that... 是写作高频表达。",
+        segments: [
+          ["There is no doubt", "main"],
+          ["that", "marker"],
+          ["hard work leads to success.", "clause"]
+        ]
+      },
+      {
+        id: 15,
+        category: "relative",
+        type: "非限制性定语从句",
+        translation: "众所周知，健康比财富更重要。",
+        note: "as 引导非限制性定语从句，指代后面整个主句“健康比财富更重要”。常放在句首，用逗号与主句隔开。",
+        segments: [
+          ["As", "marker"],
+          ["we all know,", "clause"],
+          ["health is more important than wealth.", "main"]
+        ]
+      },
+      {
+        id: 16,
+        category: "special",
+        type: "时间状语从句 + 倒装",
+        translation: "只有当我丢了手机，我才意识到自己有多依赖它。",
+        note: "only + 状语从句置于句首时，主句需要部分倒装：将助动词 did 提到主语 I 前。后面的 how much 从句是 realize 的宾语从句。",
+        segments: [
+          ["Only when", "marker"],
+          ["I lost my phone", "clause"],
+          ["did I realize", "inversion"],
+          ["how much I depended on it.", "nested", "宾语从句"]
+        ]
+      },
+      {
+        id: 17,
+        category: "special",
+        type: "比较状语从句",
+        translation: "我们练习得越多，就会越自信。",
+        note: "the + 比较级..., the + 比较级... 表示“越……越……”。两个分句都保持正常陈述语序。",
+        segments: [
+          ["The more", "marker"],
+          ["we practice,", "clause"],
+          ["the more confident", "marker"],
+          ["we will become.", "main"]
+        ]
+      },
+      {
+        id: 18,
+        category: "adverbial",
+        type: "原因状语从句",
+        translation: "我尊重他，不是因为他成功，而是因为他诚实。",
+        note: "not because..., but because... 表示“不是因为……而是因为……”。两个 because 后面都接完整句子。",
+        segments: [
+          ["I respect him", "main"],
+          ["not because", "marker"],
+          ["he is successful,", "clause"],
+          ["but because", "marker"],
+          ["he is honest.", "nested", "第二个原因从句"]
+        ]
+      },
+      {
+        id: 19,
+        category: "adverbial",
+        type: "让步状语从句",
+        translation: "无论输赢，我们都应该尽力。",
+        note: "whether... or... 引导让步状语从句，表示“无论……还是……”。从句中使用陈述语序。",
+        segments: [
+          ["Whether", "marker"],
+          ["we win or lose,", "clause"],
+          ["we should try our best.", "main"]
+        ]
+      },
+      {
+        id: 20,
+        category: "adverbial",
+        type: "条件状语从句",
+        translation: "除非我们现在采取行动，否则问题会变得更严重。",
+        note: "unless 引导条件状语从句，相当于 if... not。写作时同样常用“主将从现”的结构。",
+        segments: [
+          ["Unless", "marker"],
+          ["we take action now,", "clause"],
+          ["the problem will become worse.", "main"]
+        ]
+      },
+      {
+        id: 21,
+        category: "adverbial",
+        type: "条件状语从句",
+        translation: "只要我们齐心协力，就能克服任何困难。",
+        note: "as long as 表示“只要”，引导条件状语从句。主句使用情态动词 can，表达具备条件后的结果。",
+        segments: [
+          ["As long as", "marker"],
+          ["we work together,", "clause"],
+          ["we can overcome any difficulty.", "main"]
+        ]
+      },
+      {
+        id: 22,
+        category: "adverbial",
+        type: "让步状语从句",
+        translation: "尽管任务很困难，我们还是设法按时完成了。",
+        note: "even though 比 although 语气更强，表示“即使、尽管”。主句 managed to do 表示“设法做成”。",
+        segments: [
+          ["Even though", "marker"],
+          ["the task was difficult,", "clause"],
+          ["we managed to finish it on time.", "main"]
+        ]
+      },
+      {
+        id: 23,
+        category: "adverbial",
+        type: "目的状语从句",
+        translation: "我早起是为了能赶上第一班公交车。",
+        note: "so that 引导目的状语从句，表示“以便、为了”。从句中常用 can / could / may 等情态动词。",
+        segments: [
+          ["I got up early", "main"],
+          ["so that", "marker"],
+          ["I could catch the first bus.", "clause"]
+        ]
+      },
+      {
+        id: 24,
+        category: "adverbial",
+        type: "结果状语从句",
+        translation: "那是一次如此美好的经历，以至于我永远不会忘记。",
+        note: "such + a / an + 形容词 + 可数名词单数 + that，表示“如此……以至于……”。注意与 so... that 的搭配区别。",
+        segments: [
+          ["It was such a wonderful experience", "main"],
+          ["that", "marker"],
+          ["I will never forget it.", "clause"]
+        ]
+      },
+      {
+        id: 25,
+        category: "relative",
+        type: "定语从句",
+        translation: "这就是我度过最快乐岁月的学校。",
+        note: "where 引导定语从句，修饰表示地点的先行词 the school，并在从句中作地点状语。",
+        segments: [
+          ["This is the school", "main"],
+          ["where", "marker"],
+          ["I spent my happiest years.", "clause"]
+        ]
+      },
+      {
+        id: 26,
+        category: "relative",
+        type: "定语从句",
+        translation: "我永远不会忘记我们一起植树的那一天。",
+        note: "when 引导定语从句，修饰表示时间的先行词 the day，并在从句中作时间状语。",
+        segments: [
+          ["I will never forget the day", "main"],
+          ["when", "marker"],
+          ["we planted trees together.", "clause"]
+        ]
+      },
+      {
+        id: 27,
+        category: "relative",
+        type: "定语从句",
+        translation: "那本改变我人生的书是父亲送给我的。",
+        note: "that 引导定语从句，修饰先行词 the book，并在从句中作主语。主句谓语是 was given，构成被动语态。",
+        segments: [
+          ["The book", "main"],
+          ["that", "marker"],
+          ["changed my life", "clause"],
+          ["was given to me by my father.", "main"]
+        ]
+      },
+      {
+        id: 28,
+        category: "noun",
+        type: "主语从句",
+        translation: "任何愿意帮助别人的人都值得我们尊重。",
+        note: "whoever 引导主语从句，意为“任何……的人”，在整个句子中作主语。谓语 deserves 使用第三人称单数。",
+        segments: [
+          ["Whoever", "marker"],
+          ["is willing to help others", "clause"],
+          ["deserves our respect.", "main"]
+        ]
+      },
+      {
+        id: 29,
+        category: "adverbial",
+        type: "让步状语从句",
+        translation: "无论遇到什么困难，我们都不应该放弃。",
+        note: "whatever 引导让步状语从句，表示“无论什么”。whatever difficulties 在从句中作 meet 的宾语。",
+        segments: [
+          ["Whatever difficulties", "marker"],
+          ["we meet,", "clause"],
+          ["we should never give up.", "main"]
+        ]
+      },
+      {
+        id: 30,
+        category: "noun",
+        type: "宾语从句",
+        translation: "这取决于我们是否愿意改变。",
+        note: "whether 引导宾语从句，放在介词 on 后面，表示“是否”。介词后通常不用 if 引导这种名词性从句。",
+        segments: [
+          ["It depends on", "main"],
+          ["whether", "marker"],
+          ["we are willing to change.", "clause"]
+        ]
+      }
+    ];
+
+    const categoryNames = {
+      noun: "名词性从句",
+      relative: "定语从句",
+      adverbial: "状语从句",
+      special: "倒装 / 比较"
+    };
+
+    const roleNames = {
+      main: "主句",
+      clause: "从句",
+      marker: "引导词 / 关联词",
+      nested: "嵌套从句",
+      inversion: "倒装结构"
+    };
+
+    const grid = document.getElementById("sentenceGrid");
+    const searchInput = document.getElementById("searchInput");
+    const filterChips = document.getElementById("filterChips");
+    const unmasteredToggle = document.getElementById("unmasteredToggle");
+    const visibleCount = document.getElementById("visibleCount");
+    const masteredCount = document.getElementById("masteredCount");
+    const progressBar = document.getElementById("progressBar");
+    const resetBtn = document.getElementById("resetBtn");
+    const randomBtn = document.getElementById("randomBtn");
+    const revealAllBtn = document.getElementById("revealAllBtn");
+    const annotationToggle = document.getElementById("annotationToggle");
+    const toast = document.getElementById("toast");
+
+    const storageKey = "zhongkao-complex-sentences-mastered-v1";
+    let activeCategory = "all";
+    let query = "";
+    let onlyUnmastered = false;
+    let allTranslationsOpen = false;
+    let annotationsVisible = true;
+    let mastered = new Set();
+    let toastTimer;
+
+    try {
+      const saved = JSON.parse(localStorage.getItem(storageKey) || "[]");
+      if (Array.isArray(saved)) {
+        mastered = new Set(saved.map(Number).filter(Number.isFinite));
+      }
+    } catch (error) {
+      mastered = new Set();
+    }
+
+    function escapeHtml(value) {
+      return String(value).replace(/[&<>"']/g, function (character) {
+        return {
+          "&": "&amp;",
+          "<": "&lt;",
+          ">": "&gt;",
+          '"': "&quot;",
+          "'": "&#39;"
+        }[character];
+      });
+    }
+
+    function englishOf(sentence) {
+      return sentence.segments.map(function (segment) {
+        return segment[0];
+      }).join(" ");
+    }
+
+    function sentenceMatches(sentence) {
+      const categoryMatches = activeCategory === "all" || sentence.category === activeCategory;
+      const masteryMatches = !onlyUnmastered || !mastered.has(sentence.id);
+      const haystack = [
+        englishOf(sentence),
+        sentence.translation,
+        sentence.note,
+        sentence.type,
+        categoryNames[sentence.category]
+      ].join(" ").toLowerCase();
+      const queryMatches = !query || haystack.includes(query);
+      return categoryMatches && masteryMatches && queryMatches;
+    }
+
+    function renderSentenceSegments(sentence) {
+      return sentence.segments.map(function (segment) {
+        const text = segment[0];
+        const role = segment[1];
+        const label = segment[2] || roleNames[role] || "结构";
+        return '<span class="segment role-' + role + '" data-label="' + escapeHtml(label) +
+          '" title="' + escapeHtml(label + "：" + text) + '">' + escapeHtml(text) + "</span>";
+      }).join(" ");
+    }
+
+    function renderMiniMap(sentence) {
+      const uniqueRoles = [...new Set(sentence.segments.map(function (segment) {
+        return segment[1];
+      }))];
+      return uniqueRoles.map(function (role) {
+        return '<span class="mini-key role-' + role + '"><i aria-hidden="true"></i>' +
+          escapeHtml(roleNames[role] || "结构") + "</span>";
+      }).join("");
+    }
+
+    function renderCard(sentence, index) {
+      const isMastered = mastered.has(sentence.id);
+      return [
+        '<article class="sentence-card cat-' + sentence.category + (isMastered ? " is-mastered" : "") +
+          '" data-id="' + sentence.id + '" data-category="' + sentence.category +
+          '" style="--order:' + Math.min(index, 12) + '">',
+          '<div class="card-head">',
+            '<span class="card-index">' + String(sentence.id).padStart(2, "0") + "</span>",
+            '<span class="type-pill">' + escapeHtml(sentence.type) + "</span>",
+            '<button class="master-toggle" type="button" data-action="master" aria-pressed="' +
+              String(isMastered) + '">',
+              '<span class="status-icon" aria-hidden="true">' + (isMastered ? "✓" : "") + "</span>",
+              "<span>" + (isMastered ? "已掌握" : "标记掌握") + "</span>",
+            "</button>",
+          "</div>",
+          '<div class="sentence-wrap">',
+            '<p class="sentence">' + renderSentenceSegments(sentence) + "</p>",
+            '<div class="mini-map" aria-hidden="true">' + renderMiniMap(sentence) + "</div>",
+          "</div>",
+          '<div class="card-actions">',
+            '<button class="action-btn" type="button" data-action="translate" aria-expanded="false">',
+              '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5h10M9 3v2c0 4.5-2.2 7.6-5.5 9.5M6 9.5c1.4 2.8 3.9 4.9 6.8 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="m14 20 3-8 3 8M15.1 17h3.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+              '<span class="action-label">显示翻译</span>',
+            "</button>",
+            '<button class="action-btn" type="button" data-action="note" aria-expanded="false">',
+              '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4.5h10l4 4V20H5V4.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8 11h8M8 14.5h8M8 7.5h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>',
+              '<span class="action-label">语法拆解</span>',
+            "</button>",
+            '<button class="action-btn speak-btn" type="button" data-action="speak" aria-label="朗读句子" title="朗读句子">',
+              '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 10v4h3l4 3V7l-4 3H5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M15 9.2c.8.7 1.2 1.7 1.2 2.8s-.4 2.1-1.2 2.8M17.5 6.8c1.4 1.2 2.2 3 2.2 5.2s-.8 4-2.2 5.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>',
+            "</button>",
+          "</div>",
+          '<div class="panel translation-panel" data-panel="translation" aria-hidden="true"><div class="panel-inner"><div class="panel-card"><span class="panel-label">中文</span>' +
+            escapeHtml(sentence.translation) + "</div></div></div>",
+          '<div class="panel note-panel" data-panel="note" aria-hidden="true"><div class="panel-inner"><div class="panel-card"><span class="panel-label">拆解</span>' +
+            escapeHtml(sentence.note) + "</div></div></div>",
+        "</article>"
+      ].join("");
+    }
+
+    function applyTranslationState() {
+      grid.querySelectorAll(".sentence-card").forEach(function (card) {
+        const panel = card.querySelector('[data-panel="translation"]');
+        const button = card.querySelector('[data-action="translate"]');
+        if (!panel || !button) return;
+        panel.classList.toggle("is-open", allTranslationsOpen);
+        panel.setAttribute("aria-hidden", String(!allTranslationsOpen));
+        button.classList.toggle("is-active", allTranslationsOpen);
+        button.setAttribute("aria-expanded", String(allTranslationsOpen));
+        button.querySelector(".action-label").textContent = allTranslationsOpen ? "收起翻译" : "显示翻译";
+      });
+    }
+
+    function render() {
+      const filtered = sentences.filter(sentenceMatches);
+      visibleCount.textContent = String(filtered.length);
+
+      if (!filtered.length) {
+        grid.innerHTML = '<div class="empty-state"><strong>没有找到匹配的句子</strong>换一个关键词，或关闭“只看未掌握”再试试。</div>';
+      } else {
+        grid.innerHTML = filtered.map(renderCard).join("");
+      }
+
+      applyTranslationState();
+      updateProgress();
+    }
+
+    function updateProgress() {
+      const validMastered = [...mastered].filter(function (id) {
+        return sentences.some(function (sentence) {
+          return sentence.id === id;
+        });
+      });
+      mastered = new Set(validMastered);
+      masteredCount.textContent = String(mastered.size);
+      progressBar.style.width = (mastered.size / sentences.length * 100) + "%";
+      try {
+        localStorage.setItem(storageKey, JSON.stringify([...mastered]));
+      } catch (error) {
+        // Local storage may be unavailable in a restricted browser context.
+      }
+    }
+
+    function setMastered(card, shouldMaster) {
+      const id = Number(card.dataset.id);
+      if (shouldMaster) {
+        mastered.add(id);
+      } else {
+        mastered.delete(id);
+      }
+
+      card.classList.toggle("is-mastered", shouldMaster);
+      const button = card.querySelector('[data-action="master"]');
+      button.setAttribute("aria-pressed", String(shouldMaster));
+      button.querySelector(".status-icon").textContent = shouldMaster ? "✓" : "";
+      button.querySelector("span:last-child").textContent = shouldMaster ? "已掌握" : "标记掌握";
+      updateProgress();
+
+      showToast(shouldMaster ? "已加入掌握清单" : "已移出掌握清单");
+      if (onlyUnmastered && shouldMaster) {
+        window.setTimeout(render, 260);
+      }
+    }
+
+    function setPanel(card, panelName, open) {
+      const panel = card.querySelector('[data-panel="' + panelName + '"]');
+      const actionName = panelName === "translation" ? "translate" : "note";
+      const button = card.querySelector('[data-action="' + actionName + '"]');
+      panel.classList.toggle("is-open", open);
+      panel.setAttribute("aria-hidden", String(!open));
+      button.classList.toggle("is-active", open);
+      button.setAttribute("aria-expanded", String(open));
+      button.querySelector(".action-label").textContent = panelName === "translation"
+        ? (open ? "收起翻译" : "显示翻译")
+        : (open ? "收起解析" : "语法拆解");
+    }
+
+    function showToast(message) {
+      window.clearTimeout(toastTimer);
+      toast.textContent = message;
+      toast.classList.add("show");
+      toastTimer = window.setTimeout(function () {
+        toast.classList.remove("show");
+      }, 1800);
+    }
+
+    grid.addEventListener("click", function (event) {
+      const button = event.target.closest("button[data-action]");
+      if (!button) return;
+      const card = button.closest(".sentence-card");
+      if (!card) return;
+      const action = button.dataset.action;
+      const sentence = sentences.find(function (item) {
+        return item.id === Number(card.dataset.id);
+      });
+
+      if (action === "master") {
+        setMastered(card, button.getAttribute("aria-pressed") !== "true");
+      }
+
+      if (action === "translate") {
+        const panel = card.querySelector('[data-panel="translation"]');
+        setPanel(card, "translation", !panel.classList.contains("is-open"));
+      }
+
+      if (action === "note") {
+        const panel = card.querySelector('[data-panel="note"]');
+        setPanel(card, "note", !panel.classList.contains("is-open"));
+      }
+
+      if (action === "speak" && sentence) {
+        if (!("speechSynthesis" in window)) {
+          showToast("当前浏览器暂不支持语音朗读");
+          return;
+        }
+        window.speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(englishOf(sentence));
+        utterance.lang = "en-US";
+        utterance.rate = 0.82;
+        window.speechSynthesis.speak(utterance);
+        showToast("正在朗读第 " + sentence.id + " 句");
+      }
+    });
+
+    filterChips.addEventListener("click", function (event) {
+      const chip = event.target.closest("button[data-filter]");
+      if (!chip) return;
+      activeCategory = chip.dataset.filter;
+      filterChips.querySelectorAll(".filter-chip").forEach(function (item) {
+        item.classList.toggle("active", item === chip);
+      });
+      render();
+    });
+
+    searchInput.addEventListener("input", function () {
+      query = searchInput.value.trim().toLowerCase();
+      render();
+    });
+
+    unmasteredToggle.addEventListener("change", function () {
+      onlyUnmastered = unmasteredToggle.checked;
+      render();
+    });
+
+    resetBtn.addEventListener("click", function () {
+      mastered.clear();
+      updateProgress();
+      render();
+      showToast("掌握进度已重置");
+    });
+
+    randomBtn.addEventListener("click", function () {
+      const filtered = sentences.filter(sentenceMatches);
+      if (!filtered.length) {
+        showToast("当前筛选结果为空");
+        return;
+      }
+      const picked = filtered[Math.floor(Math.random() * filtered.length)];
+      const card = grid.querySelector('.sentence-card[data-id="' + picked.id + '"]');
+      if (!card) return;
+      grid.querySelectorAll(".is-spotlight").forEach(function (item) {
+        item.classList.remove("is-spotlight");
+      });
+      card.classList.add("is-spotlight");
+      const panel = card.querySelector('[data-panel="translation"]');
+      if (panel) setPanel(card, "translation", true);
+      card.scrollIntoView({ behavior: "smooth", block: "center" });
+      showToast("抽到第 " + picked.id + " 句 · " + picked.type);
+      window.setTimeout(function () {
+        card.classList.remove("is-spotlight");
+      }, 2600);
+    });
+
+    revealAllBtn.addEventListener("click", function () {
+      allTranslationsOpen = !allTranslationsOpen;
+      revealAllBtn.setAttribute("aria-pressed", String(allTranslationsOpen));
+      revealAllBtn.querySelector("span").textContent = allTranslationsOpen ? "翻译全部隐藏" : "翻译全部显示";
+      applyTranslationState();
+      showToast(allTranslationsOpen ? "已展开当前句子的翻译" : "已收起当前句子的翻译");
+    });
+
+    annotationToggle.addEventListener("click", function () {
+      annotationsVisible = !annotationsVisible;
+      document.body.classList.toggle("annotations-off", !annotationsVisible);
+      annotationToggle.setAttribute("aria-pressed", String(annotationsVisible));
+      annotationToggle.querySelector("span").textContent = annotationsVisible ? "隐藏标注" : "显示标注";
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (document.body.classList.contains("presentation-mode")) return;
+      const activeTag = document.activeElement ? document.activeElement.tagName : "";
+      if (event.key === "/" && activeTag !== "INPUT" && activeTag !== "TEXTAREA") {
+        event.preventDefault();
+        searchInput.focus();
+      }
+    });
+
+    Object.keys(categoryNames).forEach(function (category) {
+      const counter = document.querySelector('[data-count="' + category + '"]');
+      if (counter) {
+        counter.textContent = String(sentences.filter(function (sentence) {
+          return sentence.category === category;
+        }).length);
+      }
+    });
+
+    render();
+    updateProgress();
+
+    const presentationStage = document.getElementById("presentationStage");
+    const prevSlideBtn = document.getElementById("prevSlideBtn");
+    const nextSlideBtn = document.getElementById("nextSlideBtn");
+    const slideIndex = document.getElementById("slideIndex");
+    const slideType = document.getElementById("slideType");
+    const slideProgress = document.getElementById("slideProgress");
+    const translationToggle = document.getElementById("translationToggle");
+    const noteToggle = document.getElementById("noteToggle");
+    const overviewBtn = document.getElementById("overviewBtn");
+    const overviewDialog = document.getElementById("overviewDialog");
+    const overviewGrid = document.getElementById("overviewGrid");
+    const closeOverviewBtn = document.getElementById("closeOverviewBtn");
+    const fullscreenBtn = document.getElementById("fullscreenBtn");
+    const voiceSelect = document.getElementById("voiceSelect");
+    const speakBtn = document.getElementById("speakBtn");
+    const speakLabel = document.getElementById("speakLabel");
+    const voiceHelpBtn = document.getElementById("voiceHelpBtn");
+    const voiceHelpDialog = document.getElementById("voiceHelpDialog");
+    const closeVoiceHelpBtn = document.getElementById("closeVoiceHelpBtn");
+    const refreshVoicesBtn = document.getElementById("refreshVoicesBtn");
+
+    let currentSlideIndex = 0;
+    let translationVisible = false;
+    let noteVisible = false;
+    let availableVoices = [];
+    let speechActive = false;
+    let activeUtterance = null;
+
+    const speechSupported = "speechSynthesis" in window && "SpeechSynthesisUtterance" in window;
+    const voiceStorageKey = "zhongkao-deck-voice-uri-v1";
+
+    function buildDeckProgress() {
+      slideProgress.innerHTML = sentences.map(function (sentence, index) {
+        return '<button class="progress-segment" type="button" data-slide-index="' + index +
+          '" aria-label="跳至第 ' + sentence.id + ' 句" title="第 ' + sentence.id + ' 句 · ' +
+          escapeHtml(sentence.type) + '"></button>';
+      }).join("");
+    }
+
+    function isEnglishVoice(voice) {
+      return /^en(?:[-_]|$)/i.test(voice.lang || "");
+    }
+
+    function voiceLabel(voice) {
+      const mode = voice.localService ? "本地" : "在线";
+      return voice.name + " · " + mode;
+    }
+
+    function voiceRank(voice) {
+      const name = voice.name.toLowerCase();
+      const language = (voice.lang || "").toLowerCase().replace("_", "-");
+      const isMicrosoft = name.includes("microsoft");
+      const isNatural = name.includes("natural") || name.includes("online");
+      if (isMicrosoft && isNatural && language === "en-us") return 0;
+      if (isMicrosoft && isNatural && language === "en-gb") return 1;
+      if (isMicrosoft && isNatural) return 2;
+      if (isMicrosoft) return 3;
+      if (voice.localService) return 4;
+      return 5;
+    }
+
+    function populateVoices() {
+      if (!speechSupported) {
+        availableVoices = [];
+        voiceSelect.innerHTML = '<option value="">当前浏览器不支持语音朗读</option>';
+        voiceSelect.disabled = true;
+        return;
+      }
+
+      const allVoices = window.speechSynthesis.getVoices();
+      const englishVoices = allVoices.filter(isEnglishVoice);
+      availableVoices = (englishVoices.length ? englishVoices : allVoices).slice().sort(function (a, b) {
+        const rankDifference = voiceRank(a) - voiceRank(b);
+        return rankDifference || a.name.localeCompare(b.name, "en");
+      });
+
+      if (!availableVoices.length) {
+        voiceSelect.innerHTML = '<option value="">未检测到可用音色</option>';
+        voiceSelect.disabled = true;
+        return;
+      }
+
+      const microsoftVoices = availableVoices.filter(function (voice) {
+        return /microsoft/i.test(voice.name);
+      });
+      const otherVoices = availableVoices.filter(function (voice) {
+        return !/microsoft/i.test(voice.name);
+      });
+
+      function optionsMarkup(voices) {
+        return voices.map(function (voice) {
+          return '<option value="' + escapeHtml(voice.voiceURI) + '">' +
+            escapeHtml(voiceLabel(voice)) + "</option>";
+        }).join("");
+      }
+
+      let markup = "";
+      if (microsoftVoices.length) {
+        markup += '<optgroup label="微软英语音色">' + optionsMarkup(microsoftVoices) + "</optgroup>";
+      }
+      if (otherVoices.length) {
+        markup += '<optgroup label="' + (englishVoices.length ? "其他英语音色" : "全部可用音色") + '">' +
+          optionsMarkup(otherVoices) + "</optgroup>";
+      }
+
+      const previousSelection = voiceSelect.value;
+      let savedVoice = "";
+      try {
+        savedVoice = localStorage.getItem(voiceStorageKey) || "";
+      } catch (error) {
+        savedVoice = "";
+      }
+
+      voiceSelect.innerHTML = markup;
+      voiceSelect.disabled = false;
+
+      const preferredVoiceURI = [previousSelection, savedVoice].find(function (voiceURI) {
+        return availableVoices.some(function (voice) {
+          return voice.voiceURI === voiceURI;
+        });
+      }) || availableVoices[0].voiceURI;
+
+      voiceSelect.value = preferredVoiceURI;
+      voiceSelect.title = availableVoices.find(function (voice) {
+        return voice.voiceURI === preferredVoiceURI;
+      }).name;
+    }
+
+    function setSpeechState(active) {
+      speechActive = active;
+      speakBtn.classList.toggle("is-speaking", active);
+      speakBtn.setAttribute("aria-pressed", String(active));
+      speakLabel.textContent = active ? "停止" : "朗读";
+    }
+
+    function stopSpeech() {
+      if (!speechSupported) return;
+      window.speechSynthesis.cancel();
+      activeUtterance = null;
+      setSpeechState(false);
+    }
+
+    function openVoiceHelp() {
+      if (typeof voiceHelpDialog.showModal === "function") {
+        voiceHelpDialog.showModal();
+      } else {
+        voiceHelpDialog.setAttribute("open", "");
+      }
+    }
+
+    function closeVoiceHelp() {
+      if (typeof voiceHelpDialog.close === "function") {
+        voiceHelpDialog.close();
+      } else {
+        voiceHelpDialog.removeAttribute("open");
+      }
+    }
+
+    function speakCurrentSentence() {
+      if (!speechSupported) {
+        showToast("当前浏览器不支持语音朗读");
+        openVoiceHelp();
+        return;
+      }
+
+      if (speechActive || window.speechSynthesis.speaking || window.speechSynthesis.pending) {
+        stopSpeech();
+        return;
+      }
+
+      if (!availableVoices.length) populateVoices();
+      const selectedVoice = availableVoices.find(function (voice) {
+        return voice.voiceURI === voiceSelect.value;
+      });
+
+      if (!selectedVoice) {
+        showToast("未检测到可用音色，请先安装英语语音包");
+        openVoiceHelp();
+        return;
+      }
+
+      window.speechSynthesis.cancel();
+      const current = sentences[currentSlideIndex];
+      const utterance = new SpeechSynthesisUtterance(englishOf(current));
+      utterance.voice = selectedVoice;
+      utterance.lang = selectedVoice.lang || "en-US";
+      utterance.rate = 0.82;
+      utterance.pitch = 1;
+      utterance.volume = 1;
+      utterance.onstart = function () {
+        setSpeechState(true);
+      };
+      utterance.onend = function () {
+        activeUtterance = null;
+        setSpeechState(false);
+      };
+      utterance.onerror = function (event) {
+        activeUtterance = null;
+        setSpeechState(false);
+        if (event.error !== "interrupted" && event.error !== "canceled") {
+          showToast("语音播放失败，请更换音色后重试");
+        }
+      };
+
+      activeUtterance = utterance;
+      setSpeechState(true);
+      window.setTimeout(function () {
+        window.speechSynthesis.speak(utterance);
+      }, 0);
+    }
+
+    function renderOverviewGrid() {
+      overviewGrid.innerHTML = sentences.map(function (sentence, index) {
+        return '<button class="overview-item" type="button" data-slide-index="' + index +
+          '" data-category="' + sentence.category + '">' +
+          '<span class="overview-num">' + String(sentence.id).padStart(2, "0") + "</span>" +
+          '<span class="overview-type">' + escapeHtml(sentence.type) + "</span>" +
+          "</button>";
+      }).join("");
+    }
+
+    function syncInsightCards() {
+      const translationCard = presentationStage.querySelector(".translation-card");
+      const noteCard = presentationStage.querySelector(".note-card");
+      const insightStrip = presentationStage.querySelector(".slide-insight-strip");
+      if (!translationCard || !noteCard || !insightStrip) return;
+
+      translationCard.classList.toggle("is-visible", translationVisible);
+      noteCard.classList.toggle("is-visible", noteVisible);
+      insightStrip.hidden = !translationVisible && !noteVisible;
+
+      translationToggle.classList.toggle("is-active", translationVisible);
+      noteToggle.classList.toggle("is-active", noteVisible);
+      translationToggle.setAttribute("aria-pressed", String(translationVisible));
+      noteToggle.setAttribute("aria-pressed", String(noteVisible));
+    }
+
+    function updateDeckStatus() {
+      const current = sentences[currentSlideIndex];
+      slideIndex.textContent = String(current.id).padStart(2, "0");
+      slideType.textContent = current.type;
+      prevSlideBtn.disabled = currentSlideIndex === 0;
+      nextSlideBtn.disabled = currentSlideIndex === sentences.length - 1;
+      document.title = "第 " + current.id + " 句 · " + current.type + " · 复合句投屏";
+
+      Array.from(slideProgress.children).forEach(function (segment, index) {
+        segment.classList.toggle("is-past", index < currentSlideIndex);
+        segment.classList.toggle("is-current", index === currentSlideIndex);
+        segment.setAttribute("aria-current", index === currentSlideIndex ? "step" : "false");
+      });
+
+      overviewGrid.querySelectorAll(".overview-item").forEach(function (item) {
+        item.classList.toggle("is-current", Number(item.dataset.slideIndex) === currentSlideIndex);
+      });
+    }
+
+    function renderDeckSlide() {
+      const current = sentences[currentSlideIndex];
+      const number = String(current.id).padStart(2, "0");
+
+      presentationStage.innerHTML = [
+        '<article class="deck-slide cat-' + current.category + '" data-number="' + number + '" data-id="' + current.id + '">',
+          '<div class="slide-meta">',
+            '<span class="slide-number">' + number + "</span>",
+            '<span class="slide-type">' + escapeHtml(current.type) + "</span>",
+            '<span class="slide-category">' + escapeHtml(categoryNames[current.category]) + "</span>",
+          "</div>",
+          '<div class="slide-layout">',
+            '<div class="slide-sentence-column">',
+              '<div class="slide-sentence-shell is-covered">',
+                '<p class="slide-sentence">' + renderSentenceSegments(current) + "</p>",
+                '<button class="sentence-cover" type="button" data-action="reveal-sentence" aria-label="点击揭晓本句英文">',
+                  '<span class="reveal-mark" aria-hidden="true">',
+                    '<svg viewBox="0 0 24 24" fill="none"><path d="M3.5 12s3.1-5.5 8.5-5.5 8.5 5.5 8.5 5.5-3.1 5.5-8.5 5.5S3.5 12 3.5 12Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.7"/></svg>',
+                  "</span>",
+                  '<span class="reveal-title">点击揭晓英文</span>',
+                  '<span class="reveal-subtitle">Click to reveal</span>',
+                "</button>",
+              "</div>",
+              '<div class="slide-legend" aria-label="本句结构标注">' + renderMiniMap(current) + "</div>",
+            "</div>",
+            '<div class="slide-insight-strip" hidden>',
+              '<section class="insight-card translation-card" aria-label="中文翻译">',
+                '<span class="insight-card-label">中文翻译</span>',
+                "<p>" + escapeHtml(current.translation) + "</p>",
+              "</section>",
+              '<section class="insight-card note-card" aria-label="语法解析">',
+                '<span class="insight-card-label">语法拆解</span>',
+                "<p>" + escapeHtml(current.note) + "</p>",
+              "</section>",
+            "</div>",
+          "</div>",
+        "</article>"
+      ].join("");
+
+      presentationStage.scrollTop = 0;
+      syncInsightCards();
+      updateDeckStatus();
+    }
+
+    function goToSlide(index) {
+      const boundedIndex = Math.max(0, Math.min(sentences.length - 1, index));
+      currentSlideIndex = boundedIndex;
+      stopSpeech();
+      renderDeckSlide();
+    }
+
+    function nextSlide() {
+      if (currentSlideIndex < sentences.length - 1) {
+        goToSlide(currentSlideIndex + 1);
+      }
+    }
+
+    function previousSlide() {
+      if (currentSlideIndex > 0) {
+        goToSlide(currentSlideIndex - 1);
+      }
+    }
+
+    function toggleTranslation() {
+      translationVisible = !translationVisible;
+      syncInsightCards();
+    }
+
+    function toggleNote() {
+      noteVisible = !noteVisible;
+      syncInsightCards();
+    }
+
+    function openOverview() {
+      updateDeckStatus();
+      if (typeof overviewDialog.showModal === "function") {
+        overviewDialog.showModal();
+      } else {
+        overviewDialog.setAttribute("open", "");
+      }
+    }
+
+    function closeOverview() {
+      if (typeof overviewDialog.close === "function") {
+        overviewDialog.close();
+      } else {
+        overviewDialog.removeAttribute("open");
+      }
+    }
+
+    async function toggleFullscreen() {
+      try {
+        if (!document.fullscreenElement) {
+          await document.documentElement.requestFullscreen();
+        } else {
+          await document.exitFullscreen();
+        }
+      } catch (error) {
+        showToast("无法自动进入全屏，请按 F11");
+      }
+    }
+
+    prevSlideBtn.addEventListener("click", previousSlide);
+    nextSlideBtn.addEventListener("click", nextSlide);
+    translationToggle.addEventListener("click", toggleTranslation);
+    noteToggle.addEventListener("click", toggleNote);
+    overviewBtn.addEventListener("click", openOverview);
+    closeOverviewBtn.addEventListener("click", closeOverview);
+    fullscreenBtn.addEventListener("click", toggleFullscreen);
+    speakBtn.addEventListener("click", speakCurrentSentence);
+    voiceHelpBtn.addEventListener("click", openVoiceHelp);
+    closeVoiceHelpBtn.addEventListener("click", closeVoiceHelp);
+    voiceSelect.addEventListener("focus", populateVoices);
+
+    voiceSelect.addEventListener("change", function () {
+      try {
+        localStorage.setItem(voiceStorageKey, voiceSelect.value);
+      } catch (error) {
+        // Voice selection still works when storage is unavailable.
+      }
+      const selectedVoice = availableVoices.find(function (voice) {
+        return voice.voiceURI === voiceSelect.value;
+      });
+      if (selectedVoice) voiceSelect.title = selectedVoice.name;
+    });
+
+    refreshVoicesBtn.addEventListener("click", function () {
+      stopSpeech();
+      populateVoices();
+      showToast(availableVoices.length
+        ? "已读取 " + availableVoices.length + " 个英语音色"
+        : "未检测到可用音色，请安装后重启浏览器");
+    });
+
+    voiceHelpDialog.addEventListener("click", function (event) {
+      if (event.target === voiceHelpDialog) closeVoiceHelp();
+    });
+
+    if (speechSupported) {
+      window.speechSynthesis.addEventListener("voiceschanged", populateVoices);
+      window.addEventListener("pagehide", stopSpeech);
+    }
+
+    presentationStage.addEventListener("click", function (event) {
+      const cover = event.target.closest(".sentence-cover");
+      if (!cover) return;
+      const shell = cover.closest(".slide-sentence-shell");
+      if (!shell || !shell.classList.contains("is-covered")) return;
+
+      shell.classList.remove("is-covered");
+      cover.classList.add("is-revealed");
+      cover.setAttribute("aria-label", "英文句子已显示");
+      window.setTimeout(function () {
+        cover.remove();
+      }, 300);
+    });
+
+    slideProgress.addEventListener("click", function (event) {
+      const segment = event.target.closest(".progress-segment");
+      if (!segment) return;
+      goToSlide(Number(segment.dataset.slideIndex));
+    });
+
+    overviewGrid.addEventListener("click", function (event) {
+      const item = event.target.closest(".overview-item");
+      if (!item) return;
+      goToSlide(Number(item.dataset.slideIndex));
+      closeOverview();
+    });
+
+    overviewDialog.addEventListener("click", function (event) {
+      if (event.target === overviewDialog) closeOverview();
+    });
+
+    document.addEventListener("fullscreenchange", function () {
+      fullscreenBtn.querySelector("span").textContent = document.fullscreenElement ? "退出全屏" : "全屏";
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (overviewDialog.open || voiceHelpDialog.open) return;
+      const activeTag = document.activeElement ? document.activeElement.tagName : "";
+      const key = event.key;
+      const lowerKey = key.toLowerCase();
+
+      if (activeTag === "SELECT" || activeTag === "INPUT" || activeTag === "TEXTAREA") return;
+
+      if ((key === " " || key === "Enter") && (activeTag === "BUTTON" || activeTag === "INPUT" || activeTag === "TEXTAREA")) {
+        return;
+      }
+
+      if (key === "ArrowRight" || key === "PageDown" || key === " ") {
+        event.preventDefault();
+        nextSlide();
+      } else if (key === "ArrowLeft" || key === "PageUp") {
+        event.preventDefault();
+        previousSlide();
+      } else if (key === "Home") {
+        event.preventDefault();
+        goToSlide(0);
+      } else if (key === "End") {
+        event.preventDefault();
+        goToSlide(sentences.length - 1);
+      } else if (lowerKey === "t") {
+        event.preventDefault();
+        toggleTranslation();
+      } else if (lowerKey === "r") {
+        event.preventDefault();
+        speakCurrentSentence();
+      } else if (lowerKey === "g" || lowerKey === "n") {
+        event.preventDefault();
+        toggleNote();
+      } else if (lowerKey === "o") {
+        event.preventDefault();
+        openOverview();
+      } else if (lowerKey === "f") {
+        event.preventDefault();
+        toggleFullscreen();
+      }
+    });
+
+    buildDeckProgress();
+    renderOverviewGrid();
+    renderDeckSlide();
+    populateVoices();
+    if (speechSupported) window.setTimeout(populateVoices, 350);
+  </script>
+</body>
+</html>
